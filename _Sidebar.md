@@ -1,6 +1,6 @@
 ## Summary
 
-### [[overview.md]]
+### [[Overview | overview]]
    * [[The team | overview/about_team ]]
    * [[The projects | overview/about_projects ]]
    * [[Infrastructure | overview/about_infrastructure ]]
@@ -26,12 +26,12 @@
 ### [[Productivity | productivity ]]
    * [[Working remotely | productivity/remoteworking]]
 ### [[The Workstation | useworkstation ]]
-   * [[workstation/setupftp.md | use as file storage ]]
-   * [[workstation/setupgitserver.md | hosting git repositories ]]
+   * [[ use as file storage | workstation/setupftp]]
+   * [[hosting git repositories | workstation/setupgitserver ]]
    * Simulation machine
-   * [[workstation/setup_htaccess.md| Webserver ]]
-       * [[workstation/setupgitlist.md| gilist ]]
-       * [[workstation/setupgitbook.md| gitbook ]]
+   * [[ Webserver | workstation/setup_htaccess ]]
+       * [[ gilist | workstation/setupgitlist ]]
+       * [[ gitbook | workstation/setupgitbook ]]
    * [[Maintenance of the workstation | workstation/setupUpdate ]]
    * [[Security concept | workstation/aboutsecurity ]]
 
