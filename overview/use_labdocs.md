@@ -2,7 +2,7 @@ The **labdocs** repository
 ==========================
 
 
-** PLEASE UPDATE! This section is deprecated since we are running the labdocs now as an interactive gollum wiki ** 
+**PLEASE UPDATE! This section is deprecated since we are running the labdocs now as an interactive gollum wiki** 
 
 The webbook you are reading right now could also be called a structured wiki. It contains a constantly growing collection of information on the work in our small [team](team.md).
 
