@@ -1,11 +1,11 @@
-# Summary
+## Summary
 
-* [Overview](overview.md)
+### [[overview.md]]
    * [The team](overview/about_team.md)
    * [The projects](overview/about_projects.md)
    * [Infrastructure](overview/about_infrastructure.md)
    * [The labdocs repository](overview/use_labdocs.md)
-* [Writing](writing.md)
+### [Writing](writing.md)
    * [Classic word processors](writing/about_word.md)
    * [Markdown](writing/use_markdown.md)
        * [Scholarly Markdown](writing/about_scholarlymarkdown.md)
@@ -15,23 +15,23 @@
        * [Mendeley](writing/mendeley.md)
    * [Writing strategies](writing/about_strategies.md)
    * [Writing and version control](writing/use_versioncontrol_writing.md)
-* [Programming](programming.md)
-* [Modelling](modelling.md)
-* [Version control](about_versioncontrol.md)
+### [Programming](programming.md)
+### [Modelling](modelling.md)
+### [Version control](about_versioncontrol.md)
    * [Git](versioncontrol/about_git.md)
    * [Setting up git](versioncontrol/setup_git.md)
    * [A new workflow](versioncontrol/use_git.md)
    * [Ignoring files](versioncontrol/setup_gitignore.md)
    * [Clients](versioncontrol/use_RStudio_for_Git.md)
-* [Productivity](productivity.md)
+### [Productivity](productivity.md)
    * [Working remotely](productivity/remoteworking.md)
-* [The Workstation](useworkstation.md)
-   * [Fileserver](workstation/setupftp.md)
-   * [git repository hosting](workstation/setupgitserver.md)
+### [The Workstation](useworkstation.md)
+   * [[workstation/setupftp.md | use as file storage ]]
+   * [[workstation/setupgitserver.md | hosting git repositories ]]
    * Simulation machine
-   * [Webserver](workstation/setup_htaccess.md)
-       * [gitlist](workstation/setupgitlist.md)
-       * [gitbook](workstation/setupgitbook.md)
+   * [[workstation/setup_htaccess.md| Webserver ]]
+       * [[workstation/setupgitlist.md| gilist ]]
+       * [[workstation/setupgitbook.md| gitbook ]]
    * [Maintenance of the workstation](workstation/setupUpdate.md)
    * [Security concept](workstation/aboutsecurity.md)
 
