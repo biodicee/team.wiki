@@ -1,11 +1,14 @@
 ## Summary
 
 ### [[Overview | overview]]
+
    * [[The team | overview/about_team ]]
    * [[The projects | overview/about_projects ]]
    * [[Infrastructure | overview/about_infrastructure ]]
    * [[The labdocs repository | overview/use_labdocs ]]
+
 ### [[Writing | writing ]]
+
    * [[Classic word processors | writing/about_word ]]
    * [[Markdown | writing/use_markdown ]]
        * [[Scholarly Markdown | writing/about_scholarlymarkdown ]]
@@ -15,17 +18,25 @@
        * [[Mendeley | writing/mendeley ]]
    * [[Writing strategies | writing/about_strategies ]]
    * [[Writing and version control | writing/use_versioncontrol_writing ]]
+
 ### [[Programming | programming  ]]
+
 ### [[Modelling | modelling  ]]
+
 ### [[Version control | about_versioncontrol ]]
+
    * [[Git | versioncontrol/about_git ]]
    * [[Setting up git | versioncontrol/setup_git ]]
    * [[A new workflow | versioncontrol/use_git ]]
    * [[Ignoring files | versioncontrol/setup_gitignore ]]
    * [[Clients | versioncontrol/use_RStudio_for_Git ]]
+
 ### [[Productivity | productivity ]]
+
    * [[Working remotely | productivity/remoteworking]]
+
 ### [[The Workstation | useworkstation ]]
+
    * [[ use as file storage | workstation/setupftp]]
    * [[hosting git repositories | workstation/setupgitserver ]]
    * Simulation machine
