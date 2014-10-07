@@ -1,0 +1,68 @@
+# Security concept on the workstation
+
+The workstation is computer with a fixed IP adress. That means it is, in principle, possible to adress it through the local network *and* through the world wide web. This feature allows us to use it as a server for data storage, embedding it in a cluster or host websites.
+
+However, the university constrains this acces from the internet for security reasons.
+
+The issue is very complex and cannot be covered here in depth. Here, just a couple of things are important to know because we are responsible for the server security.
+
+## Types of networks
+
+First, each computer has an [IP adress](https://en.wikipedia.org/wiki/IP_address) of 4 bytes length ($ 2^8 $, which means each byte ranges from 0 to 255). In most cases today those IP adresses are assigned to the computer dynamically (via a thing called DNS server). But at the university, each computer gets a fixed IP adress.
+
+Imagine the internet is organised hierarchically, comparable to the computers resident country, city, street and house number. So the University of Montpellier II has a fixed IP adress area, starting with 162.38.x.x . Within the university, there is a local area network for each institute or part of an institute. Our floor is assigned the area 162.38.184.x . The final number is differentiating the individual computers. The Workstation's adress is 162.38.184.118. 
+
+A special IP range within the university is assigned to connections build via VPN. This connection protocol allows members of the University to connect into the network from everywhere in the world, to access all the scholarly services where access management is working through the IP adress, such as libraries, journals etc.. This is quite useful to manage access to our own ressources, as you will see below.
+
+
+## Types of access
+
+There are different protocolls used to access a computer through the network, for example TCP/IP, SSH or HTTP. These usually listen to calls on a particular ['port'](https://en.wikipedia.org/wiki/Port_%28computer_networking%29).
+
+These protocolls serve different purposes, they transmit different kinds of information. Most important for our use are: 
+
+- **FTP** (*File Transfer Protocol*), port 20 & 21: It is used to view and transfer files on the server. 
+- **SSH** (*Secure Shell*), port 22: It is used to build a trustworthy command tunnel to the server, which allows you to run services and programms on the server. 
+- **HTTP** (*Hypertext Transfer Protocol*), port 80: It is used to transmit websites. 
+- **HTTPS** (HTTP *Secure*), port 443: Same as HTTP, but using encrypted transmission.
+
+Other examples of protocols are POP3, IMAP and SMTP (all used for receiving and sending e-mails). 
+Ports are defined as 16 bit, so they can take numbers between 0 and 65535. 
+
+## Security settings
+
+The university can set restrictions about from which network layers the ports of the computers in the networks are accessible. For instance by default they say, HTTP is only possible between computers of the same group.
+
+Those restrictions can be lifted by request. The IT desk of the ISEM (Yannick Frontera) is the right adress for that. But it will need to be justified and the full liability will be with us.
+
+Currently, the port 80 of the workstation for http connections is open to the local network of the equipe (IP range 162.38.184.0 - 162.38.184.255) as well as for the VPN (IP range 162.38.106.0 -- 162.38.106.255). This allows accessing the gitlist and labdocs websites from within those IP ranges. 
+
+
+### VPN 
+
+We requested that the access to the HTTP webserver (port 80) on the workstation will be allowed from the VPN IP range. This allows visiting the labdocs and gitlist from home after building a VPN connection.
+
+### SSH via private/public key only
+
+SSH access is allowed from the entire internet, which is useful to allow collaborators to share git repositories or to access the computational power of the workstation. 
+
+Usually, any user can log in to the workstation via SSH (port 22) and his specific user password. Since this log-in can be tried many times, it is vulnerable to so called brute-force attacks. A hacker just needs to try repeatedly user names and passwords on the IP adress to get access to the workstation.
+
+That is why the log-in via password is disabled on the workstation and only connections via SSH are allowed [^1](http://www.linux.org/threads/how-to-force-ssh-login-via-public-key-authentication.4253/).
+
+It can be enabled and disabled by modifying the SSH config file. If logged in to the workstation, type (requiring root rights): 
+
+    sudo vi /etc/ssh/sshd_config
+    
+This opens the file with the command line editor 'vi' (a tricky thing, this one). Here you will find a line 
+
+    PasswordAuthentication no
+    
+Outcommenting this line or replacing `no` with `yes` will enable the password login again. Then you can exit the file (typing 'ZZ' in vi) and restart the SSH server by typing
+
+    sudo service ssh reload
+    
+
+### webserver constraints
+
+[Read here how to set constraints for the webserver](workstation/setup_htaccess.md)!
