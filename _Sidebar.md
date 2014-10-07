@@ -35,3 +35,4 @@
    * [Maintenance of the workstation](workstation/setupUpdate.md)
    * [Security concept](workstation/aboutsecurity.md)
 
+<span style = "font-size: 0.6;"> [[http://162.38.184.118:4567/edit/_Sidebar|Edit Sidebar]]</span>
