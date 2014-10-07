@@ -9,4 +9,17 @@ We started to use *git* for version control and collaboration. These sites will 
 
 As programming languages used in the group are diverse (C++, R, Matlab), this repository aims at being our collective knowledge base in these languages. It should include general good-practice advice as well as nice solutions and functions in all languages.
 
-As a visual representation for all this content we use *gitbook* and *gitlist*, two very convenient tools that transfer git repositories into websites. Those websites are only visible from the intranet or through VPN connection. The labdocs also contain information on how this works.
+~~As a visual representation for all this content we use *gitbook* and *gitlist*, two very convenient tools that transfer git repositories into websites. Those websites are only visible from the intranet or through VPN connection. The labdocs also contain information on how this works.~~
+
+
+## How to use this wiki
+
+Well, just use the buttons and edit whatever you like. 
+
+Good to know: 
+
+- The files are written in Markdown. 
+- You can clone the entire wiki and run it locally 
+- Since there is no user management system behind, you might want to state your authorship or contribution at the beginning of an article, just below the first header (e.g. by Sonia and Flo). This might be useful for further questions on the issue. 
+
+
