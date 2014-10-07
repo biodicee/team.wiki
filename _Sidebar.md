@@ -32,7 +32,7 @@
    * [[workstation/setup_htaccess.md| Webserver ]]
        * [[workstation/setupgitlist.md| gilist ]]
        * [[workstation/setupgitbook.md| gitbook ]]
-   * [[Maintenance of the workstation | workstation/setupUpdate.md ]]
-   * [[Security concept | workstation/aboutsecurity.md ]]
+   * [[Maintenance of the workstation | workstation/setupUpdate ]]
+   * [[Security concept | workstation/aboutsecurity ]]
 
 <span style = "font-size: 0.6;"> [[ Edit Sidebar | http://162.38.184.118:4567/edit/_Sidebar ]]</span>
