@@ -15,6 +15,7 @@
        * [[Zotero | writing/use_zotero ]]
        * [[Mendeley | writing/mendeley ]]
    * [[Writing strategies | writing/about_strategies ]]
+   * [[Grammar | writing/writing-grammar ]]
    * [[Writing and version control | writing/use_versioncontrol_writing ]]
 
 ### [[Programming | programming  ]]
