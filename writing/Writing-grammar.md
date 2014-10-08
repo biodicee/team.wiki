@@ -1,6 +1,10 @@
 # Grammar for scientific writing
 
 
+## Active or passive voice
+
+
+
 ## Use of tenses
 
 When writing scientific language it is important to be aware of the tense of the language. Mostly, we do use tense grammatically correct (also, because there is no right and wrong in language). But there are some conventions to be aware of for scientific writing. 
