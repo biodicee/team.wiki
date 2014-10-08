@@ -1,5 +1,7 @@
 ## Use of tenses
 
+When writing scientific language it is important to be aware of the tense of the language. Mostly, we do use tense grammatically correct (also, because there is no right and wrong in language). But there are some conventions to be aware of for scientific writing. 
+
 > There is one special convention of writing scientific papers that is very tricky. It has to do with tense, and it is important because its proper usage derives from scientific ethics.
 >
 > When a scientific paper has been validly published in a primary journal, it thereby becomes knowledge. Therefore, whenever you quote previously published work, ethics require you to treat that work with respect. You do this by using the present tense. It is correct ot say, 'Streptomycin inhibits the growth of M. tuberculosis (13).' Whenever you quote or discuss previously published work, you should use the present tense; you are quoting established knowledge...
