@@ -20,14 +20,16 @@ Before you start writing:
 
 Start writing:
 
+only after you figured all of that out, you actually start writing the first draft. A common order of tackling the single chapters is like this: 
+
 1. Hypotheses
 2. Methods
 3. Figures
 4. Results
-5. Discussion, rough
+5. Discussion & Conclusions, rough
 6. Introduction
-7. Discussion
-8. revise
+7. Discussion 
+8. revise everything
 
 
 ## Storyboarding 
