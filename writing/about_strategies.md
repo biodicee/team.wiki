@@ -2,12 +2,13 @@
 
 ## Strategy
 
-At the beginning of the project:
+### At the beginning of the project and during Experimental/Development phase:
 
 1. Note down your research questions and hypotheses from the very start of the project. Keep it short and precise. You can adjust or re-formulate them while the project advances. But always keep track of what you want to answer.
 2. document methods while you work in a way that allows you to copy and clean it out as soon as you start writing the report.
+3. __Read a lot__ and keep the references straight. There are many tools for personal project management: Wikis (Gollum wiki, Mediawiki, etc.), Notebook software (OneNote, Evernote) and bibliography managers (Zotero, Mendeley). You should find your own workflow that works best.
 
-Before you start writing:
+### Before you start writing:
 
 3. Note down the chapter structure of the manuscript. Classical order would be Abstract, Introcuction, Methods, Results, Discussion, but this can vary. Sometimes, a project is better described in two or three thematic sections that contain methods and results each. The high impact journals usually want Introduction, Resuls and Discussion form a concise story, and the Methods are following as a supplementary.
 4. Note down the sections or paragraphs within each chapter.
@@ -18,7 +19,7 @@ Before you start writing:
 5. Prepare the figures. Hardly ever the results are sorted out before writing (but see section on Storyboarding below). They are developed while writing. New analyses are performed, new graphs are plotted. For some studies, a [reproducable chain of scripts]() would facilitate that process.
   In the end the *right* way of visualising the findings complements the text. But you can have at least a hand drawn idea of the main result figures at hand.
 
-Start writing:
+### Start writing:
 
 only after you figured all of that out, you actually start writing the first draft. A common order of tackling the single chapters is like this: 
 
