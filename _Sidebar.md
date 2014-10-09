@@ -20,6 +20,8 @@
 
 ### [[Programming | programming  ]]
 
+* [[Python | programming/python]]
+
 ### [[Modelling | modelling  ]]
 
 ### [[Version control | about_versioncontrol ]]
