@@ -36,13 +36,14 @@
 
 ### [[The Workstation | useworkstation ]]
 
-   * [[ use as file storage | workstation/setupftp]]
-   * [[hosting git repositories | workstation/setupgitserver ]]
-   * Simulation machine
-   * [[ Webserver | workstation/setup_htaccess ]]
-       * [[ gilist | workstation/setupgitlist ]]
-       * [[ gitbook | workstation/setupgitbook ]]
-   * [[Maintenance of the workstation | workstation/setupUpdate ]]
-   * [[Security concept | workstation/aboutsecurity ]]
+- [[ use as file storage | workstation/setupftp]]
+- [[hosting git repositories | workstation/setupgitserver ]]
+- Simulation machine
+- [[ Webserver | workstation/setup_htaccess ]]
+  - [[ gilist | workstation/setupgitlist ]]
+  - [[ gitbook | workstation/setupgitbook ]]
+- [[Maintenance of the workstation | workstation/setupUpdate ]]
+- [[Security concept | workstation/aboutsecurity ]]
+- [[Set up a user | workstation/setupusers]] 
 
 <span style = "font-size: 0.6;"> [[ Edit Sidebar | http://162.38.184.118:4567/edit/_Sidebar ]]</span>
