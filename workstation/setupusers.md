@@ -11,21 +11,21 @@ http://www.cyberciti.biz/faq/howto-linux-add-user-to-group/
 
 ## basic command line tools
 - showing the current users groups
-
-	schneider@kefi118:~$  groups
-	schneider adm sudo lpadmin sambashare sftpusers
+		
+		schneider@kefi118:~$  groups
+		schneider adm sudo lpadmin sambashare sftpusers
 	
 - showing [user]s groups
 
-	$ groups [user]
+		$ groups [user]
 
 - showing the existing groups on the computer
 
-	$ cat /etc/group
+		$ cat /etc/group
 
 - showing the permissions of the files in a folder
 
-	$ ls -l
+		$ ls -l
 
 
 ## admin tools
@@ -36,7 +36,7 @@ http://www.cyberciti.biz/faq/howto-linux-add-user-to-group/
 
 	While `-m` creates an own user home directory, `-g` specifies the primary group, `-G` specifies secondary groups, `-s` defines the default shell for this user, by default this is `bash`. To add a new user, say a master student called *mats*, to the workstation, providing him with an empty home directory and adding him only to his own group, also called `mats`, you have to type:
 
-		$ sudo useradd -m mats
+		$ sudo useradd -m mats -s /bin/bash
 	
 - 	change or set a password for the new user
 
