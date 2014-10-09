@@ -42,6 +42,7 @@
 - [[ Webserver | workstation/setup_htaccess ]]
   - [[ gilist | workstation/setupgitlist ]]
   - [[ gitbook | workstation/setupgitbook ]]
+- [[ running Gollum wiki | workstation/setup-gollum-wiki ]]
 - [[Maintenance of the workstation | workstation/setupUpdate ]]
 - [[Security concept | workstation/aboutsecurity ]]
 - [[Set up a user | workstation/setupusers]] 
