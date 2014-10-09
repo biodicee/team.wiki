@@ -1,20 +1,24 @@
 To get gollum running on Linux, follow the [installation guide on GitHub](https://github.com/gollum/gollum/wiki/Installation). 
 
-## work with gollum
-
 The labdocs wiki is served by the gollums integrated Sinatra webserver to `localhost:4567` which means, it is available from anywhere within the ISEM network and via VPN by navigating in the browser to `http://162.38.184.118:4567`.
 
-Edits are automatically commited to the underlying git repository (as user `gollum`) and automatically pushed to multiple back-up remotes. 
+## work with gollum
 
+Edits are automatically commited to the underlying git repository (as user `gollum`) and automatically pushed to multiple back-up remotes (via a `post-commit` [hook](http://git-scm.com/docs/githooks)). One of these is available for lab members to clone from: 
+
+   git clone gollum@162.38.184.118:~/labdocs.wiki.git
+
+If you get your local copy of the lab wiki, you can access it when travelling or working offline.  
 
 ## run locally on your computer
 
-Unfortunately, gollum is incompatible with windows and will only run on decent operating systems. Thus, after cloning the wiki to your own computer, you can run i
+Unfortunately, gollum is incompatible with windows and will only run on decent operating systems. Thus, after cloning the wiki to your own computer, you can run it with invoking `gollum` in your labdocs directory. It will then be accessible through your webbrowser under `localhost:4567`. 
 
 ## startup as background process on the workstation
 
-to start it as a background `screen` on the workstation
-    
+For the shared use, the wiki is set up to run on the workstation as a background `screen`. This must be performed each time the workstation is rebooted. 
+
+ 
     sudo su gollum
     cd ~/labdocs
     screen -dmS wiki gollum
