@@ -33,6 +33,11 @@ CASCADE, Allometric Predation
 
 ## Alain Danet
 
+## Guilhem Doulcier 
+
+## Alexandre Génin
+
+
 ## Miguel Berdugo
 
 
