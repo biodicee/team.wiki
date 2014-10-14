@@ -28,7 +28,8 @@
 
    * [[Git | versioncontrol/about_git ]]
    * [[Setting up git | versioncontrol/setup_git ]]
-   * [[A new workflow | versioncontrol/use_git ]]
+   * [[git remotes | versioncontrol/git-remotes ]]
+   * [[git workflow | versioncontrol/use_git ]]
    * [[Ignoring files | versioncontrol/setup_gitignore ]]
    * [[Clients | versioncontrol/use_RStudio_for_Git ]]
 
