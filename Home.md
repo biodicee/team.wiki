@@ -1,4 +1,4 @@
-Kéfi Lab - Docs
+Équipe Biodicée - Docs
 ===============
 
 A documentation for work done in the group of [Sonia Kéfi](http://sonia.kefi.fr/) at the [Institut des Sciences de l'Evolution in Montpellier (ISEM)](http://www.isem.univ-montp2.fr/).
