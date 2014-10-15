@@ -45,13 +45,13 @@ Their webserver runs an instance of OwnCloud for you that is customizable and fu
 
 
 #### List of providers
-Provider    |  free limit   |     pay plan                 |   notes
+Provider    |  free limit   |     pay plan (monthly)                |   notes
 ------------|---------------|------------------------------|------------------
-Dropbox     |         2 GB  |   100 GB for 9,99 $ / month  |  excellent client, most people have it, expensive if you don't need 100GB
-Skydrive (Microsoft)    |   7GB   |     | excellent integration with Windows, nice to share Photos, criticized for privacy standards
-Amazon OwnDrive | 5 GB | 20GB for 2,99€ / month | very bad privacy, scalable to higher storage
-Wuala | 5GB | 20GB for 2,99€ | freely scalable, very high privacy (private key), complicated integration in OS
-OwnCube   |  0 GB      |  25 GB for 1,50 € /month | scalable up to 1000GB, open source software, customizable, highest privacy, unstable
+[Dropbox](https://www.dropbox.com/)     |         2 GB  |   100 GB for 9,99 $  |  excellent client, most people have it, expensive if you need more than 2GB but don't need 100GB
+[Onedrive (Microsoft)](https://onedrive.live.com)    |   7GB   |     | excellent integration with Windows, nice to share Photos, criticized for privacy standards
+[Amazon OwnDrive](https://www.amazon.de/clouddrive/home/) | 5 GB | 20GB for 2,99€  | very bad privacy, scalable to higher storage
+[Wuala](https://www.wuala.com/) | 0GB | 5GB for 0.99€ , 20GB for 2,99€ | freely scalable, very high privacy (private key), powerful but complicated client
+OwnCube   |  0 GB      |  25 GB for 1,50 €  | scalable up to 1000GB, open source software, customizable, highest privacy, unstable
 
 
 ### File storage server
