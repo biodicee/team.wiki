@@ -18,14 +18,17 @@ I will try to provide instructions how ZOTERO can be installed and set up to do 
 ## Setting up the library
 
 ### Install ZOTERO
-Visit [zotero.org](https://www.zotero.org/) and click on “download now". I recommend the Zotero Browser plugin, since it is always at hand, when needed and allows to be equiped with additional plug-ins. It comes with all functionality of the standalone Desktop program but is almost invisible, when not in use. Only a small Icon will appear on the bottom right of your browser window. A short introduction is given in the [ZOTERO quick start guide](http://www.zotero.org/support/quick_start_guide).
+
+Visit [zotero.org](https://www.zotero.org/) and click on “download now". I recommend the Zotero Browser plugin, since it is always at hand when needed and allows to be equiped with additional plug-ins. It comes with all functionality of the standalone Desktop program but is almost invisible, when not in use. Only a small Icon will appear on the bottom right of your browser window. A short introduction is given in the [ZOTERO quick start guide](http://www.zotero.org/support/quick_start_guide).
 
 ### Language Settings
-Zotero recognizes the menu language of your browser and uses it by default for the citation styles. For german browser set-up and use of Zotero in MS Word, this results in citations like (Brose u.a. 2008) or (Yodzis und Innes 1992).
+
+Zotero recognizes the menu language of your browser and uses it by default for the citation styles. For german browser set-up and use of Zotero in MS Word, this results in citations like (Brose u.a. 2008) or (Yodzis und Innes 1992).  
 To change this hidden setting, you need to go to the config files of your browser. I can only provide this fix for Firefox here, since this is what I use: type “about:config” into the URL Field of Firefox and then “Zotero” into the appearing filter field. At the line “extensions.zotero.export.bibliographyLocale”, change the blank default value to “en-US” (by double clicking). 
-Done! Now, your citations will be (Brose et. al. 2008) or (Yodzis and Innes 1992).
+Done! Now, your citations will be (Brose et al. 2008) or (Yodzis and Innes 1992).  
 
 ### Import of existing libraries
+
 #### Import from Endnote
 First, change the citation-style in EndNote to “RefMan (RIS) Export”. This style may be hidden but you can select it in the style manager. Then use the Endnote export-feature (File/Export…) to create a txt file. Then go to Zotero and use the Import-feature ( / Import) to open your txt file. 
 
@@ -42,12 +45,18 @@ Adding the reference style that you require for your actual submission could not
 
 ### Syncing or backing-up your Library
 #### Using cloud storage
+You can chose the directory where Zotero stores your library and pdfs. You might think that putting it in a directory synced with Dropbox or a similar service might be a good idea to keep it up to date on all your computers. Well, don't do that, since Zotero is not very good at solving conflicts, which certainly will occur, if you use it frequently on several computers.
+Instead, you should use WebDAV protocol.
+
+
 #### Using built-in ZOTERO cloud
 
+Zotero Sync allows you to backup and sync your library via an online server. 
 
-This is basically the library-side of ZOTERO, running now perfectly within your web-browser. To put ZOTERO to use, you now need to set up your word-processing or typesetting (LaTeX) software. 
 
 ## Using ZOTERO in your word processor
+
+So far, we discussed the library-side of ZOTERO, running now perfectly within your web-browser or as standalone client. To put ZOTERO to use, you now need to set up your word-processing or typesetting (LaTeX) software. 
 
 ### Install the Add-in for MS Word or Libre/OpenOffice
 Install the [Zotero Word-Processor Plug-In](https://www.zotero.org/support/word_processor_plugin_installation) for your preferred Word-Processor. Plug-ins for Microsoft Word and Libre/Open Office are provided. After installation and re-start of the word-processor, the Zotero tools will appear under Add-Ins in the Word toolbar.
@@ -55,7 +64,12 @@ Install the [Zotero Word-Processor Plug-In](https://www.zotero.org/support/word_
 ### Cite while you write
 Once you installed the word processor plugin, you will discover a new set of icons in your toolbar. You should visit the [ZOTERO documentation site](https://www.zotero.org/support/word_processor_plugin_usage) for a quick intro. 
 
-## Using ZOTERO with LaTeX
-It took me quite a while to find a good solution for the use of ZOTERO with LaTeX. The problem was that you could not tell ZOTERO, how the keys (the short ID-names of your references) for the use in LaTex are generated, when you exported a BibTex library. Further, you could not update the library automatically on the fly. 
+## Export ZOTERO to BibTex
+
+It took me quite a while to find a good solution for the use of ZOTERO with LaTeX. The problem was that you could not tell ZOTERO, how the keys (the short ID-names of your references) for the use in LaTex are generated, when you exported a BibTex library. Further, you could not update the library automatically on the fly.  
 But of course, somebody solved this: [Robin Wilson](http://www.rtwilson.com/academic/autozotbib) provides an excellent plug-in for Firefox and the Standalone ZOTERO. You just need to install his extension in the Browser and add a modified export style to your Zotero translators directory. He provides an excellent how-to on his web site. 
+
+### Using Bibtex for LaTeX
+
+### Using Bibtex for Markdown
 
