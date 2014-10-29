@@ -3,7 +3,7 @@
    * [[The team | overview/about_team ]]
    * [[The projects | overview/about_projects ]]
    * [[Infrastructure | overview/about_infrastructure ]]
-   * [[The labdocs repository | overview/use_labdocs ]]
+   * [[The wiki | overview/use_labdocs ]]
 
 ### [[Writing | writing ]]
 
