@@ -58,13 +58,13 @@
 ### [[Productivity | productivity ]]
 
    * [[Working remotely | productivity/remoteworking]]
-   * [ToDo List & Calendar  | productivity/todolists ]]
-   * [Documentation | productivity/documentation ]]
-   * [Project management | productivity/projectmanagement ]]
-   * [Reading & Publication alerts | productivity/reading ]]
-   * [E-Mail | productivity/remoteworking]]
-   * [Skype & co. | productivity/skype ]]
-   * [Password manager | productivity/paswordmanager ]] 
+   * [[ToDo List & Calendar  | productivity/todolists ]]
+   * [[Documentation | productivity/documentation ]]
+   * [[Project management | productivity/projectmanagement ]]
+   * [[Reading & Publication alerts | productivity/reading ]]
+   * [[E-Mail | productivity/remoteworking]]
+   * [[Skype & co. | productivity/skype ]]
+   * [[Password manager | productivity/paswordmanager ]] 
 
 ### [[The Workstation | useworkstation ]]
 
