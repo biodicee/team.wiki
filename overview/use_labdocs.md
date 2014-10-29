@@ -9,19 +9,6 @@ The website is available under the URL [http://162.38.184.118/wiki/](http://162.
 
 ## contribute
 
-All documents here should be written in [Markdown](/writing/usemarkdown.md) syntax. This simple markup is automatically interpreted by gitlist and gitbooks. While it is human readable, it is also easy to transfer into html (like for the labdocs website), LaTex (as for the labdocs pdf file) or other formats.
+All documents here should be written in [[ Markdown | /writing/usemarkdown ]] syntax. While this syntax is human readable, it is also easy to transfer into html (like for the wiki), LaTex or other formats.
 
-I suggest a standardised naming scheme for Markdown files using `use<tool>.md` for usage references or options, `about<tool>.md` for extended information and explanation, `setup<tool>.md` for infos on installation and configuration.
-
-The files should be placed in the existing folder structure within labdocs and referenced in the SUMMARY.md file, to appear in the labdocs website.
-
-Additional code files, e.g. R-functions, should be uploaded under a self-explanatory name, e.g. `colortools.r` and, if complexity requires it, be accompanied by a documentation file e.g. `usecolortools.md`. **Additionally, put comments in the code file !**
-
-
-Just as a reminder, this  is how you edit content of the labdocs:
-
-- Clone or fetch the current version of labdocs to your local computer.
-- Modify (and preview) the files in markdown. For preview of Markdown files, you can use one of the many Markdown editors, e.g. MarkdownPad, RStudio or the [gitbook editor](https://github.com/GitbookIO/editor). The latter is probably most convenient since it allows you to compile your own labdocs website/document on your computer.
-- Register the changes to git using `git add` and `git commit`.
-- Push your changes to the workstation using `git push origin master`.
-
+The files should be placed in the existing folder structure within the wiki and referenced in the SIDEBAR.md file. 
