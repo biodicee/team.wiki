@@ -1,8 +1,6 @@
 The wiki
 ========
 
-**PLEASE UPDATE! This section is deprecated since we are running the labdocs now as an interactive gollum wiki** 
-
 ## website
 
 The website is available under the URL [http://162.38.184.118/wiki/](http://162.38.184.118/wiki/), and can only be accessed from the university network or if logged in via a VPN. It is automatically generated using [gollum](https://github.com/gollum/gollum) from a directory containing loose text files and a table of contents (in the file SIDEBAR.md) put under version control using git. 
