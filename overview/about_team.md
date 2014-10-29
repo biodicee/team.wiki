@@ -14,6 +14,12 @@ Sonia Kéfi
 - e-mail:
 - office phone:
 
+Vincent Devictor
+----------------
+
+
+Francisco 'Paco' Rodriquez
+--------------------------
 
 
 Florian D. Schneider
@@ -31,20 +37,30 @@ CASCADE, Allometric Predation
 - office phone: --
 
 
-## Alain Danet
+Alain Danet
+-----------
 
-## Guilhem Doulcier 
+Miguel Berdugo
+--------------
 
-## Alexandre Génin
+Pierre Gaüzere 
+--------------
+
+Sarah Calba
+-----------
+
+Guilhem Doulcier 
+----------------
+
+Alexandre Génin
+---------------
 
 
-## Miguel Berdugo
 
+former team members
+-------------------
 
-# former team members
+### Vincent Deblauwe
 
-## Vincent Deblauwe
+### Marina Rillo
 
-## Marina Rillo
-
-## Alexandre Genin
