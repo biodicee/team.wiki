@@ -1,9 +1,9 @@
 Équipe Biodicée - Docs
 ===============
 
-A documentation for work done in the group of [Sonia Kéfi](http://sonia.kefi.fr/) at the [Institut des Sciences de l'Evolution in Montpellier (ISEM)](http://www.isem.univ-montp2.fr/).
+A documentation for work done in the group of [Sonia Kéfi](http://sonia.kefi.fr/) and Vincent Devictor at the [Institut des Sciences de l'Evolution in Montpellier (ISEM)](http://www.isem.univ-montp2.fr/).
 
-This repository is meant to establish best-practice protocols for our work in programming & writing. This includes online collaboration, version control and improvement of programming techniques. 
+This repository is meant to establish best-practice protocols for our work in general and for programming & writing in particular. This includes project management and productivity, online collaboration, version control and improvement of programming techniques. 
 
 We started to use *git* for version control and collaboration. These sites will contain information about how to set it up properly and how to include it into the daily workflow. 
 
@@ -18,8 +18,8 @@ Well, just use the buttons and edit whatever you like.
 
 Good to know: 
 
-- The files are written in Markdown. 
-- You can clone the entire wiki and run it locally 
-- Since there is no user management system behind, you might want to state your authorship or contribution at the beginning of an article, just below the first header (e.g. by Sonia and Flo). This might be useful for further questions on the issue. 
+- The files are written in [[Markdown | http://162.38.184.118:4567/writing/use_markdown]]. 
+- Since there is no user management system behind, you might want to state your authorship or contribution at the beginning of an article, just below the first header (e.g. by Sonia and Flo) or the header of the paragraph you contributed. This might be useful for further questions on the issue.
+- You can clone the entire wiki using git and run it offline 
 
 
