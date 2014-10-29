@@ -65,7 +65,7 @@ Whishlist
    * [[Documentation | productivity/documentation ]]
    * [[Project management | productivity/projectmanagement ]]
    * [[Reading & Publication alerts | productivity/reading ]]
-   * [[E-Mail | productivity/remoteworking]]
+   * [[E-Mail | productivity/mailing ]]
    * [[Skype & co. | productivity/skype ]]
    * [[Password manager | productivity/paswordmanager ]] 
 
@@ -77,13 +77,10 @@ Whishlist
 - [[ hosting git repositories | workstation/setupgitserver ]]
 - Simulation machine
 - [[ Webserver | workstation/setup_htaccess ]]
-  - [[ gilist | workstation/setupgitlist ]]
+  - [[ gitlist | workstation/setupgitlist ]]
   - [[ gitbook | workstation/setupgitbook ]]
 - [[ running Gollum wiki | workstation/setup-gollum-wiki ]]
 - [[ Maintenance of the workstation | workstation/setupUpdate ]]
 - [[ Security concept | workstation/aboutsecurity ]]
-
-<span style = "font-size: 0.6;"> [[ Edit Sidebar | http://162.38.184.118/wiki/edit/_Sidebar ]]</span>
-
 
 
