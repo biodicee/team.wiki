@@ -43,18 +43,30 @@ Classic Markdown does not support captions, since in websites, images are not ac
 to Figures and tables, chapters and sections.
 
 ## Writing environment
+
 What you need is a couple of software tools.
 
-1. A text editor that is capable of previewing Markdown, preferably with embedded figures (most do that), equations (many do that using web based tools like MathJax, e.g. [Qute](http://www.inkcode.net/qute)), and bibliography (tough one, that leaves Markx and customized RStudio, and some cloud service tools like Authorea). Preferably it should work offline, be stable and render pdf files without too much effort (That narrows it down to customized RStudio).
+1. A text editor 
+   any editor would do but to ease it you should chose one that has
+   - markdown syntax highlighting
+   - ideally one with a built in markdown preview, preferably with embedded figures (most do that, e.g. Atom, Markdownpad2)
+   - math equations support (many do that using web based tools like MathJax, e.g. [Qute](http://www.inkcode.net/qute))
+   - built in bibliography support (rare: that leaves RStudio, and some cloud service tools like Authorea)
+   - render pdf files without too much effort (That narrows it down to RStudio)
 2. A markdown renderer. The most universal tool is pandoc.
 3. LaTeX, to create pdfs from Markdown. In Windows that requires MikTeX.
 4. A slim pdf viewer: Sumatra pdf, because it can update the pdf file noiselessly, without closing and re-opening.
 5. Version control: git, of course
 
-
 ## Markdown flavours
-There are many programs that allow writing markdown, but they rely mostly on the same parsers, i.e. programs that translate Markdown into html (mostly) and other formats.
+
+There are many programs that allow writing markdown, but they rely mostly on the same parsers, i.e. programs that translate Markdown into html (mostly) and other formats. 
+
+### conventional Markdown
 
 ### Pandoc
 
 ### Multimarkdown
+
+### GitHub flavour
+
