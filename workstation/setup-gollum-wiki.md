@@ -23,7 +23,7 @@ For the shared use, the wiki is set up to run on the workstation as a background
  
     sudo su gollum
     cd ~/labdocs
-    screen -dmS wiki gollum
+    screen -dmS wiki gollum --mathjax
     exit
 
 for checking all screens open in the background: `screen -ls`
