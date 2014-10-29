@@ -54,6 +54,10 @@ The htaccess file redirects the requests of visitors and asks for the password. 
 	Require valid-user
 	
 
+### restart apache2 webserver
+
+    /etc/init.d/apache2 restart
+
 
 ### links
 
