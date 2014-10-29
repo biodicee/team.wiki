@@ -54,7 +54,10 @@ Guilhem Doulcier
 
 Alexandre Génin
 ---------------
-
+- github: [alexgenin](https://github.com/alexgenin)
+- e-mail: alexandre.genin@ens-lyon.org
+- office phone: none 
+- xmpp: alex@lecairn.org
 
 
 former team members
