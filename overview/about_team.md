@@ -37,17 +37,17 @@ CASCADE, Allometric Predation
 - office phone: --
 
 
-Alain Danet
------------
-
 Miguel Berdugo
---------------
-
-Pierre Gaüzere 
 --------------
 
 Sarah Calba
 -----------
+
+Alain Danet
+-----------
+
+Pierre Gaüzere 
+--------------
 
 Guilhem Doulcier 
 ----------------
