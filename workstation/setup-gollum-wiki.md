@@ -1,7 +1,5 @@
 To get gollum running on Linux, follow the [installation guide on GitHub](https://github.com/gollum/gollum/wiki/Installation). 
 
-*Bug solved:* [A service called avahi is keeping gollum from using the resources](https://github.com/gollum/gollum/issues/177). Once terminated, Gollum runs much faster.
-
 ## work with gollum
 
 Edits are automatically commited to the underlying git repository (as user `gollum`) and ~~automatically~~ manually pushed to multiple back-up remotes ~~(via a `post-commit` [hook](http://git-scm.com/docs/githooks))~~ (automation not working due to [this issue](https://github.com/gollum/gollum/issues/69)). One of these is available for lab members to clone from: 
@@ -32,7 +30,10 @@ leaving the wiki running and returning to the shell: `Ctrl` + `A` and `D`
 
 closing the background screen: `Ctrl` + `C`
 
-### Details
+*Bug solved:* [A service called avahi is keeping gollum from using the resources](https://github.com/gollum/gollum/issues/177). Once terminated, Gollum runs much faster. Has to be done after every reboot!
+
+
+## Details
 
 The labdocs wiki is served by the gollums integrated Sinatra webserver to `localhost:4567` which means, it is available from anywhere within the ISEM network and via VPN by navigating in the browser to `http://162.38.184.118:4567`. The university firewall blocks all ports on that IP to the outside world. For access from outside the university, we can use the VPN access at ISEM which allows adressing port 80 on our workstation (i.e. the port for regular http websites). Thus, the gollum wiki is forwarded to `http://162.38.184.118/wiki` using apache2 mod_proxy. The http.conf of the apache server contains: 
 
