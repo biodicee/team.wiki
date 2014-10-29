@@ -51,4 +51,4 @@
 - [[ Maintenance of the workstation | workstation/setupUpdate ]]
 - [[ Security concept | workstation/aboutsecurity ]]
 
-<span style = "font-size: 0.6;"> [[ Edit Sidebar | http://162.38.184.118/wiki/edit/_Sidebar ]] | [[overview/whishlist]]</span>
+<span style = "font-size: 0.6;"> [[ Edit Sidebar | http://162.38.184.118/wiki/edit/_Sidebar ]] | [[Whishlist | overview/whishlist]]</span>
