@@ -1,4 +1,4 @@
-Ideas for an R workshop: 
+## Ideas for an R workshop: 
 
 - ggplot2:
 
