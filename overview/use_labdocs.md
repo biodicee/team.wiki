@@ -28,6 +28,6 @@ Adding or moving files can be achieved in two ways. In any case, you will have t
 
 - **clone the wiki to your own computer.** This can be done by opening a terminal, navigate to the directory where you want to have your copy and type
   
-      git clone gollum@162.38.184.118:~/labdocs.wiki.git
+        git clone gollum@162.38.184.118:~/labdocs.wiki.git
   
   Technically, this clones the wiki from it's bare counterpart on the workstation (**Note:** The mirror might not always up to date since [post update hooks are not working from gollum web interface](https://github.com/gollum/gollum/issues/69). We have to implement [this tweak](https://github.com/gollum/gollum-lib/issues/12) first!)
