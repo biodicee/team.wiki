@@ -6,7 +6,7 @@ Edits are automatically commited to the underlying git repository (as user `goll
 
     git clone gollum@162.38.184.118:~/labdocs.wiki.git
 
-If you get your local copy of the lab wiki, you can access it when travelling or working offline. 
+If you get your local copy of the lab wiki, you can access it when travelling or working offline. This also could serve as a backup if the workstation has some trouble.
 
 ## run locally on your computer
 
