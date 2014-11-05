@@ -7,3 +7,5 @@ Regardless of the software you are using to write, you should take care of frequ
 
 
 ## With text based formats (.tex, .md, .txt)
+
+It is highly recommended to use a version control system, like git, to track  the changes on your repository. 
