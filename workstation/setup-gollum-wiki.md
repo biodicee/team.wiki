@@ -2,23 +2,22 @@ To get gollum running on Linux, follow the [installation guide on GitHub](https:
 
 ## work with gollum
 
-Edits are automatically commited to the underlying git repository (as user `gollum`) and ~~automatically~~ manually pushed to multiple back-up remotes ~~(via a `post-commit` [hook](http://git-scm.com/docs/githooks))~~ (automation not working due to [this issue](https://github.com/gollum/gollum/issues/69)). One of these is available for lab members to clone from: 
+Edits are automatically commited to the underlying git repository (as user `gollum`). You can clone the wiki directly to your own computer (given that you can authenticate to user gollum via ssh), by typing: 
 
     git clone gollum@162.38.184.118:~/labdocs.wiki.git
 
-If you get your local copy of the lab wiki, you can access it when travelling or working offline.  
+If you get your local copy of the lab wiki, you can access it when travelling or working offline. 
 
 ## run locally on your computer
 
-Unfortunately, gollum is incompatible with windows and will only run on decent operating systems. Thus, after cloning the wiki to your own computer, you can run it with invoking `gollum` in your labdocs directory. It will then be accessible through your webbrowser under `localhost:4567`. 
+Unfortunately, due to some dependency, gollum is incompatible with windows and will only run on decent operating systems. On Linux and Mac, after cloning the wiki to your own computer, you can run it with invoking `gollum` in your labdocs directory. It will then be accessible through your webbrowser under `localhost:4567`. 
 
 ## startup as background process on the workstation
 
-For the shared use, the wiki is set up to run on the workstation as a background `screen`. This must be performed each time the workstation is rebooted. 
-
+For the shared use, the wiki is set up to run on the workstation as a background `screen`. This must be performed each time the workstation is rebooted. (**TODO!**: set-up autostart service)
  
     sudo su gollum
-    cd ~/labdocs
+    cd ~/labdocs.wiki.git
     screen -dmS wiki gollum --mathjax --base-path wiki
     exit
 
@@ -30,7 +29,7 @@ leaving the wiki running and returning to the shell: `Ctrl` + `A` and `D`
 
 closing the background screen: `Ctrl` + `C`
 
-*Bug solved:* [A service called avahi is keeping gollum from using the resources](https://github.com/gollum/gollum/issues/177). Once terminated, Gollum runs much faster. Has to be done after every reboot!
+*Bug solved:* [A service called avahi is keeping gollum from using the resources](https://github.com/gollum/gollum/issues/177). Once terminated, Gollum runs much faster. Has to be done after each reboot!
 
 
 ## Details
