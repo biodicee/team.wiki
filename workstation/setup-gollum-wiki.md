@@ -4,7 +4,7 @@ To get gollum running on Linux, follow the [installation guide on GitHub](https:
 
 Edits are automatically commited to the underlying git repository (as user `gollum`) and ~~automatically~~ manually pushed to multiple back-up remotes ~~(via a `post-commit` [hook](http://git-scm.com/docs/githooks))~~ (automation not working due to [this issue](https://github.com/gollum/gollum/issues/69)). One of these is available for lab members to clone from: 
 
-   git clone gollum@162.38.184.118:~/labdocs.wiki.git
+    git clone gollum@162.38.184.118:~/labdocs.wiki.git
 
 If you get your local copy of the lab wiki, you can access it when travelling or working offline.  
 
