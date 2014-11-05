@@ -21,7 +21,7 @@
 ### [[Programming | programming  ]]
 
 * [[Python | programming/python]]
-* [[R | programming/R]]
+* [[R | programming/R/R_basics]]
 
 ### [[Modelling | modelling  ]]
 
