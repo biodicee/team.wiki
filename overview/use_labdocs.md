@@ -30,10 +30,9 @@ Adding or moving files can be achieved in two ways. In any case, you will have t
   
         git clone gollum@162.38.184.118:~/labdocs.wiki.git
   
-  ~~Technically, this clones the wiki from it's bare counterpart on the workstation (**Note:** The mirror is not automatically up to date since [post update hooks are not working from gollum web interface](https://github.com/gollum/gollum/issues/69). We have to implement [this tweak](https://github.com/gollum/gollum-lib/issues/12) first!)~~  
   After you edited the content (e.g. using a Text/Markdown editor or adding files), and commited it to the git repository, you can push the edits back to the Mirror using 
    
         git push origin master
    
-   ~~(For the same reason as above, the edits will not immediately be reflected in the wiki !!! you will have to log-in to user gollum via `ssh gollum@162.38.184.118` and go to the wiki `cd ~/labdocs` and pull changes from the mirror `git pull home master`)~~   
+   
 
