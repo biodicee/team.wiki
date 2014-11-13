@@ -10,24 +10,20 @@ If you get your local copy of the lab wiki, you can access it when travelling or
 
 ## run locally on your computer
 
-Unfortunately, due to some dependency, gollum is incompatible with windows and will only run on decent operating systems. On Linux and Mac, after cloning the wiki to your own computer, you can run it with invoking `gollum` in your labdocs directory. It will then be accessible through your webbrowser under `localhost:4567`. 
+Unfortunately, due to some dependency, gollum is incompatible with windows and will only run on decent operating systems. On Linux and Mac, after cloning the wiki to your own computer, you can run it with invoking `gollum` in your labdocs directory. It will then be accessible through your webbrowser under `localhost:4567`. By default, math and file uploads are not supported. If you want to have it available, launch gollum by typing
+
+    gollum --mathjax --allow-uploads page
+
 
 ## startup as background process on the workstation
 
-For the shared use, the wiki is set up to run on the workstation as a background `screen`. This must be performed each time the workstation is rebooted. (**TODO!**: set-up autostart service)
+For the shared use, the wiki is set up to run on the workstation as a background `screen`. This must be performed each time the workstation is rebooted. (**TODO!**: set-up autostart service) as user 'gollum'. Thus, log-in to the workstation using `ssh gollum@162.38.184.118` and type
  
-    sudo su gollum
     cd ~/labdocs.wiki.git
-    screen -dmS wiki gollum --mathjax --base-path wiki
+    screen -dmS wiki gollum --mathjax --base-path wiki --allow-uploads page
     exit
 
-for checking all screens open in the background: `screen -ls`
-
-for reconnecting to the wiki: `screen -r wiki`
-
-leaving the wiki running and returning to the shell: `Ctrl` + `A` and `D`
-
-closing the background screen: `Ctrl` + `C`
+To see a list of all screens open in the background: `screen -ls`. To return to the screen running the wiki type `screen -r wiki`, where you can shut down the wiki and the screen by hitting  `Ctrl` + `C` and then `Y`. 
 
 *Bug solved:* [A service called avahi is keeping gollum from using the resources](https://github.com/gollum/gollum/issues/177). Once terminated, Gollum runs much faster. Has to be done after each reboot!
 
