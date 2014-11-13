@@ -11,13 +11,12 @@ You can edit any file in the wiki and add new ones using the menu on top. Please
 
 - All documents should be written in valid [[ Markdown | writing/use_markdown ]] syntax. While this syntax is human readable, it is also easy to transfer into html (like for the wiki), LaTex or other formats.
 - The files should be placed in the existing folder structure within the wiki and referenced in the SIDEBAR.md file. 
-- When creating new files, give them meaningful filenames!
+- When uploading or creating new files, give them meaningful filenames!
 
 ## contribute (advanced)
 
 The web interface is limited in some regards, because you can't
 
-- add figures or other assets (videos, pdf files, etc.)
 - move files into another directory
 - edit files that are broken
 - commit under your own name
