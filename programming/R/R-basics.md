@@ -1,19 +1,4 @@
-## Ideas for an R workshop:
+# pages about R
 
-- ggplot2:
-
-- parallelism :
-  - general considerations: most notably environments
-  - explicit parallelism vs implicit parallelism
-  - foreach
-
-- plyr/dplyr: split/apply/combine strategy
-
-- rmarkdown
-
-- good practices in R
- - update.packages
- - coding conventions
-
-- misc
- - paste0
+* [[Draft for an R workshop | programming/R-workshop-draft.md]]
+* [[Parallelism in R | programming/useRparallel.md]]
