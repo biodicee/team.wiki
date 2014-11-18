@@ -5,7 +5,7 @@ As mentioned above, several tools can be used to implement version control in yo
 
 Standalone clients for windows are available:
  - [Github for Windows](https://windows.github.com/): the official client for the use of GitHub as a hosting service. But it can handle any local repository by dragging the directory onto the application window. It also can connect to remote repositories hosted elsewere (unconfirmed!). A disadvantage is that it uses a different vocabulary than the actual git (e.g. 'syncing' for pushing, pulling and fetching ).
- - [Git for Windows](https://msysgit.github.io/) (a.k.a. msysgit): A more general tool.
+ - [Git for Windows](https://msysgit.github.io/) (a.k.a. msysgit): A more general tool. It is limited in terms of configuration of language. It will auto-detect the system language and translage most of the git promts into your language (add, commit, push, branch), which is really, really annoying. It can be fixed though (see google). 
 
 ## Using RStudio for Version Control
 
