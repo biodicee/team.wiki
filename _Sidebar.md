@@ -24,7 +24,7 @@
 * [[R | programming/R/R-basics]]
 
 ### [[Modelling | modelling  ]]
-* [[Sensitivity Analysis | modelling/sensitivity_analysis]]
+* [[Sensitivity Analysis | modelling/Sensitivity-Analysis]]
 
 ### [[Version control | about_versioncontrol ]]
 
