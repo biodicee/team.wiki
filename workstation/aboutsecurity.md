@@ -62,6 +62,35 @@ Outcommenting this line or replacing `no` with `yes` will enable the password lo
 
     sudo service ssh reload
     
+### Troubleshooting
+
+If your ssh connection still does not work without promting a password or with the response
+
+    Permission denied (publickey).
+
+then there is something wrong. Check the following:
+
+- [ ] the public key on the workstation matches the public key on your local computer. 
+- [ ] the users .ssh directory has the right permissions. It must be in mode `700`. To check, type `ls -l -a` in your home directory, and look for `.ssh`: it should have `rwx------`! the owner must be the user. 
+- [ ] same for the users 'authorized_keys' file. 
+
+If positive, the ssh server has trouble reading your authorized_keys file without you being logged in with your account. This would be the case if your home directory is encrypted (as it is in Sonias case).
+
+**Solution: ([from this source](https://help.ubuntu.com/community/SSH/OpenSSH/Keys#Troubleshooting))**
+
+If you have an encrypted home directory, SSH cannot access your authorized_keys file because it is inside your encrypted home directory and won't be available until after you are authenticated. Therefore, SSH will default to password authentication.
+
+To solve this, create a folder outside your home named `/etc/ssh/<username>` (replace "<username>" with your actual username). This directory should have `755` permissions and be owned by the user. Move the 'authorized_keys' file into it. The authorized_keys file should have `644` permissions and be owned by the user.
+
+Then edit your `/etc/ssh/sshd_config` and add:
+
+    AuthorizedKeysFile    /etc/ssh/%u/authorized_keys
+
+Finally, restart ssh with:
+
+    sudo service ssh restart
+
+The next time you connect with SSH you should not have to enter your password. 
 
 ### webserver constraints
 
