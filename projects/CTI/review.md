@@ -32,6 +32,7 @@ __Interpretation:__
 * They take as example 
   * Pressure = Land use change, Xi = SSI 
   * Pressure = Climate change, Xi = STI (Guilhem: JE SUIS PAS D'ACCORD!, STI n'est pas une mesure de vulnerabilité).
+
 ### Barnagaud 2012
 
 ## Properties and limits of CWM
