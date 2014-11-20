@@ -80,7 +80,7 @@ If positive, the ssh server has trouble reading your authorized_keys file withou
 
 If you have an encrypted home directory, SSH cannot access your authorized_keys file because it is inside your encrypted home directory and won't be available until after you are authenticated. Therefore, SSH will default to password authentication.
 
-To solve this, create a folder outside your home named `/etc/ssh/<username>` (replace "<username>" with your actual username). This directory should have `755` permissions and be owned by the user. Move the 'authorized_keys' file into it. The authorized_keys file should have `644` permissions and be owned by the user.
+To solve this, create a folder outside your home named `/etc/ssh/<username>` (replace `<username>` with your actual username). This directory should have `755` permissions and be owned by the user. Move the 'authorized_keys' file into it. The authorized_keys file should have `644` permissions and be owned by the user.
 
 Then edit your `/etc/ssh/sshd_config` and add:
 
