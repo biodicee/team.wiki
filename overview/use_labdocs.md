@@ -35,14 +35,13 @@ The web interface is limited in some regards, because you can't:
 - move files into another directory,
 - edit files that are broken.
 
-To be able to do this, you have to
-[[ have an ssh access on the workstation || workstation/useSSH]] and
+To be able to do this, you have to have your public key appended to gollum's .ssh/authorized_keys ([[which can be done by anyone who already is authorized || /workstation/useSSH]]) and 
 [[ clone the wiki || versioncontrol/use_git ]] on your computer.
 
 The following command clone the entire team wiki into a folder named
 wiki placed inside your working directory:
 
-        git clone <user>@162.38.184.118:/home/gollum/labdocs.wiki.git wiki
+        git clone gollum@162.38.184.118:/home/gollum/labdocs.wiki.git wiki
 
 After you edited the content (e.g. using a Text/Markdown editor or
 adding files), and committed your modifications, you can push the edits
