@@ -52,6 +52,10 @@ Pierre Gaüzere
 Guilhem Doulcier 
 ----------------
 
+- website: [http://www.eleves.ens.fr/home/doulcier/](http://www.eleves.ens.fr/home/doulcier/)
+- github: [geeklhem](https://www.github.com/geeklhem)
+- e-mail: [guilhem.doulcier@ens.fr](guilhem.doulcier@ens.fr)
+
 Alexandre Génin
 ---------------
 - github: [alexgenin](https://github.com/alexgenin)
