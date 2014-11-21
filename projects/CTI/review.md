@@ -1,5 +1,11 @@
+;; This buffer is for notes you don't want to save, and for Lisp evaluation.
+;; If you want to create a file, visit that file with C-x C-f,
+;; then enter the text in that file's own buffer.
+
 # Community Weighted Meanings
 A fresh look at a growing family of indexes. 
+
+[[_TOC_]]
 
 ## Review of CWM usage
 _First of all, we need to do a review of the way people use CWM. We are on a thin line:_
@@ -61,6 +67,7 @@ __Interpretation:__
   * Pressure = Climate change, Xi = STI (Guilhem: JE SUIS PAS D'ACCORD!, STI n'est pas une mesure de vulnerabilité).
 
 ### Barnagaud 2012
+
 
 
 
