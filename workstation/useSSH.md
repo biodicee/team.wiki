@@ -56,6 +56,20 @@ Then, navigate to the `.ssh`-folder and create an empty file called `authorized_
     
 From now on, you should be granted access to your useraccount without beeing asked for a password.
 
+### Set up an alias for easier access
+
+Having to type something like `<user>@162.38.184.118` each time you want to do a `ssh` or a `scp` can be a bother. However, on Linux there is a way to define an alias for your ssh connections. To do that you have to edit (or create) the file `~/.ssh/config` and put the following inside (the indentation is important):
+
+     Host biodicee
+	      User <user>
+	      HostName 162.38.184.118
+
+You can now use it in all your ssh-related commands ! Here are some example:
+
+     ssh biodicee 
+     scp biodicee:a_file_that_i_want ~/a_place_where_i_want_it
+     rsync -azrh my_project biodicee:my_project
+     git clone biodicee:some_repo.git
 
 ## 2. Pulling and pushing *git* repositories
 Of course, when pulling or pushing data from our repository to a remote one, git needs a connection between those two computers. The repositories are stored on the remote workstation under an own username with limited rights. We therefore don't connect to our own user on the workstation, but to a passive user called *git*. This user does not even have a password, so he can't do any harm. 
