@@ -1,7 +1,7 @@
 # Classical word processors
 
 
-I assume Microsoft Word, Libre Office and co are well-known. A few tipps can be collected here.
+I assume Microsoft Word, Libre Office and co are well-known. A few tips can be collected here.
 
 ## Use paragraph styles
 
