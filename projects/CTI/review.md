@@ -33,14 +33,17 @@ __Interpretations:__
 create different community indicators, these were more strongly interrelated than species original data." (Guilhem: Là non plus je suis pas d'accord, en fait si je le suis, mais ce n'est pas un bon argument pour défendre les CWM, si je prends des vecteurs aléatoires, ils seront toujours plus corrélés quand on les pondère par le même vecteur d'abondance. Ce n'est pas une propriété écologiquement interessante)
  
 ### Devictor 2012 
-__The CTI is used to answer the question:__ 
+__The CTI is used to :__ quantify the yearly change in community
+composition in response to climate change
+
 
 __Interpretations:__
 * "The [increase] in CTI does not tell which and how particular species are affected by climate change
 but integrates the actual decline of cold species, increase of warm
 species and the combination of both". We should add: _and a differential
 increase or decrease of all species favoring hot species_. 
- 
+
+__Robustness of the result is addressed by__ Re-sampling removing 20% of the species.
 
 __Organisms:__ Birds, Butterflies.
 
@@ -58,6 +61,8 @@ __Interpretation:__
   * Pressure = Climate change, Xi = STI (Guilhem: JE SUIS PAS D'ACCORD!, STI n'est pas une mesure de vulnerabilité).
 
 ### Barnagaud 2012
+
+
 
 
 ## Properties and limits of CWM
