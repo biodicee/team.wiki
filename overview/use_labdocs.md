@@ -1,37 +1,62 @@
 The wiki
 ========
 
-## website
+## Website
 
-The website is available under the URL [http://162.38.184.118/wiki/](http://162.38.184.118/wiki/), and can only be accessed from the university network or if logged in via a VPN. It is automatically generated using [gollum](https://github.com/gollum/gollum) from a directory containing loose text files and a table of contents (in the file SIDEBAR.md) put under version control using git. 
+The website is available under the URL
+[http://162.38.184.118/wiki/](http://162.38.184.118/wiki/), and can
+only be accessed from the university network or if logged in via a
+VPN. It is automatically generated using
+[gollum](https://github.com/gollum/gollum) from a directory containing
+loose text files and a table of contents (in the file SIDEBAR.md) put
+under version control using git.
 
-## contribute (simple)
+## Contribute with the web interface (simple)
 
-You can edit any file in the wiki and add new ones using the menu on top. Please follow these guidelines:
+You can edit any file in the wiki and add new ones using the menu on
+top. Please follow these guidelines:
 
-- All documents should be written in valid [[ Markdown | writing/use_markdown ]] syntax. While this syntax is human readable, it is also easy to transfer into html (like for the wiki), LaTex or other formats.
-- The files should be placed in the existing folder structure within the wiki and referenced in the SIDEBAR.md file. 
-- When uploading or creating new files, give them meaningful filenames!
+- All documents should be written in valid
+  [[ Markdown | writing/use_markdown ]] syntax. While this syntax is
+  human readable, it is also easy to transfer into html (like for the
+  wiki), LaTex or other formats.
+- The files should be placed in the existing folder structure within
+  the wiki and referenced in the SIDEBAR.md file.
+- When uploading or creating new files, give them meaningful
+  filenames!
 
-## contribute (advanced)
+## Contribute with your own tools (advanced)
 
-The web interface is limited in some regards, because you can't
+The web interface is limited in some regards, because you can't:
 
-- move files into another directory
-- edit files that are broken
-- commit under your own name
+- read or edit the wiki while offline or without a VPN access to the university,
+- use a real text editor (gedit, emacs, vim, kate, notepad++...),
+- commit under your own name,
+- move files into another directory,
+- edit files that are broken.
 
-Adding or moving files can be achieved in two ways. In any case, you will have to be registered for ssh to the user gollum on the workstation, i.e. your a public key is appended to gollums `.ssh/authorized_keys`, which can be done by anyone who already is authorized. 
+To be able to do this, you have to
+[[ have an ssh access on the workstation || workstation/useSSH]] and
+[[ clone the wiki || versioncontrol/use_git ]] on your computer.
 
-- **access the filesystem of the wiki by connecting via ssh.** This can be done in the terminal *or* by using a graphical client like Filezilla *or* by setting the wiki directory as a network drive on your computer (Linux only). 
+The following command clone the entire team wiki into a folder named
+wiki placed inside your working directory:
 
-- **clone the wiki to your own computer.** This can be done by opening a terminal, navigate to the directory where you want to have your copy and type
-  
-        git clone gollum@162.38.184.118:~/labdocs.wiki.git
-  
-  After you edited the content (e.g. using a Text/Markdown editor or adding files), and commited it to the git repository, you can push the edits back to the Mirror using 
+        git clone <user>@162.38.184.118:/home/gollum/labdocs.wiki.git wiki
+
+After you edited the content (e.g. using a Text/Markdown editor or
+adding files), and committed your modifications, you can push the edits
+back to the Mirror using:
    
         git push origin master
    
-   
+Once you have cloned the wiki on your computer, you can also
+[[run a local instance of the HTML rendering engine || workstation/setup-gollum-wiki]]
+to access your copy of the wiki with `localhost:4567` in your
+browser. Provided the rendering engine is
+[[installed on your computer||https://github.com/gollum/gollum/wiki/Installation]],
+the command is:
+
+        gollum --mathjax --allow-uploads page
+
 
