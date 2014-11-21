@@ -1,7 +1,3 @@
-;; This buffer is for notes you don't want to save, and for Lisp evaluation.
-;; If you want to create a file, visit that file with C-x C-f,
-;; then enter the text in that file's own buffer.
-
 # Community Weighted Meanings
 A fresh look at a growing family of indexes. 
 
@@ -23,6 +19,7 @@ __Interpretation:__
 * Climate warning is favoring high-STI species, thus the CTI increase.
 * A temporal CTI shift can be seen as a northward shift of the community (if we consider that the slope CTI/latitude is constant).
  
+### Dulvy 2008
 ### Clavero 2011
 __The CTI is studied to answer the question:__ What is the influence of the main current landscape dynamics on climate change community indicators ?
 
@@ -38,6 +35,11 @@ __Interpretations:__
 *  Different scale of STI and SAI (altitude) are somewhat correlated but there are outliers. "In spite of these differences at the species level, when information of species occurrences was pooled to
 create different community indicators, these were more strongly interrelated than species original data." (Guilhem: Là non plus je suis pas d'accord, en fait si je le suis, mais ce n'est pas un bon argument pour défendre les CWM, si je prends des vecteurs aléatoires, ils seront toujours plus corrélés quand on les pondère par le même vecteur d'abondance. Ce n'est pas une propriété écologiquement interessante)
  
+### Godet 2011
+Waders in winter long-term changes of migratory bird assemblages facing climate change.pdf
+
+### Jiguet 2011
+Community responses to extreme climatic conditions.pdf
 ### Devictor 2012 
 __The CTI is used to :__ quantify the yearly change in community
 composition in response to climate change
@@ -67,8 +69,29 @@ __Interpretation:__
   * Pressure = Climate change, Xi = STI (Guilhem: JE SUIS PAS D'ACCORD!, STI n'est pas une mesure de vulnerabilité).
 
 ### Barnagaud 2012
+### Lindström 2012
+Rapid changes in bird community composition at multiple temporal and spatial scales in response to recent cli.pdf
+### Barnagaud  2013
+Species’ thermal preferences affect forest bird communities along landscape and local scale habitat gradient.pdf
+
+### Cheung 2013.
+Signature of ocean warming in global fisheries catch.pdf
+### Davey 2013
+Impact of climate change on communities revealing species' contribution.pdf
+### Lenoir 2013
+Local temperatures inferred from plant communities suggest strong spatial buffering of climate warming across Nor.pdf
 
 
+
+### Roth 2014
+Plants, birds and butterflies short-term responses of species communities to climate warming
+### Zografou 2014
+Signals of climate change in butterfly communities in a Mediterranean protected area.pdf
+
+
+
+
+### Princé 2014
 
 
 
