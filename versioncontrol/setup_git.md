@@ -1,6 +1,10 @@
 Setting up git on your computer
 ===============================
 
+See:
+https://cascade-wp6.github.io/git_intro/#/
+For the slides of Flo's introduction to Git
+
 ## Installation
 
 -  	**in Ubuntu**:
