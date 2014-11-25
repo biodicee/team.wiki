@@ -11,7 +11,11 @@ _First of all, we need to do a review of the way people use CWM. We are on a thi
 _All things considered, I think that we have to find a middle ground. But all along the way we have to keep in mind what comes from the properties. I propose to start with a rather crude review: below is a summary of how the CTI/CXI was used in each article (by chronological order)._
 
 ### Devictor 2008
-__The CTI is introduced to answer the question:__ Are species distributions tracking climate fast enough. It is an alternative to a predicted/actual envelope comparison that would dependent on accurate predictions (with pop. model) and survey. 
+
+__The CTI is introduced to answer the question:__
+Are species distributions tracking climate fast enough. It is an
+alternative to a predicted/actual envelope comparison that would
+dependent on accurate predictions (with pop. model) and survey.
 
 __Organisms:__ Birds.
 
@@ -20,6 +24,31 @@ __Interpretation:__
 * A temporal CTI shift can be seen as a northward shift of the community (if we consider that the slope CTI/latitude is constant).
  
 ### Dulvy 2008
+Climate change and deepening of the North Sea fish
+assemblage: a biotic indicator of warming seas
+
+__Question:__ Are there coherent
+assemblage-wide responses to climate change that could be used as a
+reprsesentative indicator of changing biological state.
+
+"There is a wide range of desirable indicator properties, including
+specificity to a single pressure, sensitivity or strength of response,
+the lag in response and the spatial and taxonomic representativeness
+of the indicator (Rice & Rochet 2005)."
+
+
+__Organisms:__ Fish.
+
+__Interpretation:__ (J'ai pas l'impression qu'ils utilisent du CTI)
+* Species’ geographic distributions were summarized using the centre
+of distribution estimated as the mean latitude weighted by the natural
+log of the mean abundance (survey catch) in each statistical rectangle
+(Rindorf & Lewy 2006).
+* We used four measures of geographic distribution: the mean latitude,
+  minimum latitude, maximum latitude and mean depth.
+* Latitude anomalies were converted from degrees to kilometres.
+
+
 ### Clavero 2011
 __The CTI is studied to answer the question:__ What is the influence of the main current landscape dynamics on climate change community indicators ?
 
@@ -38,8 +67,85 @@ create different community indicators, these were more strongly interrelated tha
 ### Godet 2011
 Waders in winter long-term changes of migratory bird assemblages facing climate change.pdf
 
+__The CTI is used to :__ Monitor the effect of climate change on
+assemblages of species rather than on a species by species basis. 
+
+* _Log-transform:_ As waders are gregarious species and can change from very low to
+very high numbers locally (table 1), CTI was calculated from the log
+(x + 1)-transformed abundances to account for high variations in
+species abundances.
+* _Robsutness to abundance data_ We also calculated CTI from the
+presence/absence transformed abundances
+* _Robustness to removing a sp._ (We therefore tested the robustness
+of the temporal trend in CTI to changes in the presence or absence of
+particular species. To do so, we randomly and gradually removed
+species from the total pool of 23 species, and calculated the trend in
+CTI for the remaining species (bootstrap algorithm). This was done for
+1000 random removals of 1– 17 species (i.e. 75% of the 23 species). If
+the overall trend in CTI was dependent on the dynamics of only few
+species, we expected to find a poor robustness of the simulated trends
+to the change in the species considered.)
+
+__Interpretations__: the increase in CTI robust to bootstrap
+"demonstrates an important reassembly of the wader assemblages at large
+spatio-temporal scale on their wintering grounds".
+ 
+
+
 ### Jiguet 2011
-Community responses to extreme climatic conditions.pdf
+Community responses to extreme climatic conditions
+
+__The CTI is used to:__
+
+* Assess direct and indirect effects of extreme climatic
+events such as heat waves and droughts on communities:
+    - _Direct_: expected rapid shifts towards the dominance of species
+able to cope with the temperature or water availability constraints
+imposed by the extreme event.
+    - _Indirect_: “climatic debt”, indirect impacts on animal
+populations and communities because of habitat modifications,
+interaction with other stresses.
+
+* Disentangle the relative importance of neutral and
+niche-based processes. 
+
+__Organisms:__ Birds.
+
+__Interpretation:__
+* "A temporal increase in CTI (°C per year) directly reflects that the
+relative abundance of individuals belong- ing to species dependent on
+higher temperatures (i.e.  with a high STI) is increasing within
+species assemblages"
+
+* No evidence for a relationship between local increase in CTI and
+local temperature anomaly (2003): the consistent and linear increase
+in CTI of the French avifauna documented in Devictor et al. (2008) is
+probably occurring at its higher rate with no potential acceleration
+for extra community adjustment to a particularly high temperature in a
+given year.  hot- or cold-dwelling species have not been affected
+sufficiently to change metrics obtained at the community level. "The
+absence of community changes in a given year may mask important
+changes in populations of individual species."
+
+* All successive pairs of index (popualtions size given by poisson
+regression) changes are significantly and negatively correlated except
+for the comparison between the pairs of years 2003-2004 and 2004-2005:
+No re-equilibrium of population sizes after the strong impact of the
+heat wave. Specific populations did not seem to be able to recover
+rapidly in terms of population density from the negative impact of the
+heat wave. The short-term recovery of bird populations of individual
+species seems to be the rule except after a strong impact of extreme
+high tem- peratures. The non-recovery of breeding populations impacted
+by the heat wave inevitably implies changes in local community
+composition, which are however not visible when calculating the
+instantaneous change in CTI.
+
+__Limits outlined__ : The CTI is not able to detect the non
+re-equilibrium of species following the heatwave. (Given buy the fact
+that following this year, the tendency in abundance was not correlated
+between pairs of years.)
+
+
 ### Devictor 2012 
 __The CTI is used to :__ quantify the yearly change in community
 composition in response to climate change
@@ -56,7 +162,10 @@ __Robustness of the result is addressed by__ Re-sampling removing 20% of the spe
 __Organisms:__ Birds, Butterflies.
 
 ### Kampichler 2012
-__The CTI is used to answer the question:__ What is the impact of climate change on communities. It is an alternative for diversity indexes (e.g. taxonomic).
+
+__The CTI is used to answer the question:__ What
+is the impact of climate change on communities. It is an alternative
+for diversity indexes (e.g. taxonomic).
 
 __Organisms:__ Birds.
 
@@ -69,30 +178,60 @@ __Interpretation:__
   * Pressure = Climate change, Xi = STI (Guilhem: JE SUIS PAS D'ACCORD!, STI n'est pas une mesure de vulnerabilité).
 
 ### Barnagaud 2012
+
+__The CTI is used to:__ explore the relationships between the habitat
+and thermal dimensions of the ecological niche in European common
+birds.
+
+__Organisms:__ Birds.
+
+__Limits outlined:__
+1. cold climate species tend to have niche positions in closed
+   habitats, as expected by the conjunction of the biogeographic
+   history of birds’ habitats, and their current continent-scale
+   gradients.
+2. There is a positive correlation between thermal and habitat niche
+   breadths, a pattern consistent with macroecological predictions
+   concerning the processes shaping species’ distributions.
+   
 ### Lindström 2012
-Rapid changes in bird community composition at multiple temporal and spatial scales in response to recent cli.pdf
+Rapid changes in bird community composition at multiple temporal and spatial scales in response to recent cli
+
+__The CTI is used to see:__ how the composition of species assemblages
+respond to spatial and short-term change in climate.
+
+Ideally, assessing changes in community composition in response to
+climate change should integrate: time delay and scale (different
+phenomenon at local -habitat, species interaction- and continental
+scale -biogeographical history, gradient-)
+
+__Organisms:__ Birds (Sweden).
+
+__Interpretation:__ 
+* The composition of Swedish bird communities seems to rapidly and
+closely track changes in summer temperatures.  In all time-series,
+there was a significant 1–3 yr lag between summer temperature and CTI.
+
+
+
+
 ### Barnagaud  2013
-Species’ thermal preferences affect forest bird communities along landscape and local scale habitat gradient.pdf
-
+Species’ thermal preferences affect forest bird communities along landscape and local scale habitat gradient
 ### Cheung 2013.
-Signature of ocean warming in global fisheries catch.pdf
+Signature of ocean warming in global fisheries catch
 ### Davey 2013
-Impact of climate change on communities revealing species' contribution.pdf
+Impact of climate change on communities revealing species' contribution
 ### Lenoir 2013
-Local temperatures inferred from plant communities suggest strong spatial buffering of climate warming across Nor.pdf
-
-
-
+Local temperatures inferred from plant communities suggest strong spatial buffering of climate warming across Nor
 ### Roth 2014
 Plants, birds and butterflies short-term responses of species communities to climate warming
 ### Zografou 2014
-Signals of climate change in butterfly communities in a Mediterranean protected area.pdf
-
-
-
-
+Signals of climate change in butterfly communities in a Mediterranean protected area
 ### Princé 2014
-
+### Bertrand 2011
+Fait un CTI pour les plantes pour s'en servir comme variable de climat
+### Violle 2012
+Explique les limites des approches qui négligent la variabilité infraspécifique.
 
 
 ## Properties and limits of CWM
