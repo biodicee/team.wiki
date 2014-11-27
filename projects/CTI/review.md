@@ -213,20 +213,142 @@ closely track changes in summer temperatures.  In all time-series,
 there was a significant 1–3 yr lag between summer temperature and CTI.
 
 
-
-
 ### Barnagaud  2013
+
 Species’ thermal preferences affect forest bird communities along landscape and local scale habitat gradient
+
 ### Cheung 2013.
+
 Signature of ocean warming in global fisheries catch
+
 ### Davey 2013
+
 Impact of climate change on communities revealing species' contribution
+
+J'iamgine que c'est l'article qui propose le concept d'analyse des
+contributions par jacknife, même s'ils ne le font pas sur le CTI mais
+sur les diversité. (d'ailleurs les STI n'ont pas d'effet sur la
+contribution).
+
+Il y a quand même un passage sur le CTI:
+
+_"More recently there has been an effort to use indices that represent
+functional aspects of communities to exam- ine the impact of
+environmental change. For example, the community temperature index
+(CTI) reflects the relative composition of high- versus low-
+temperature dwellers in local communities (Devictor et al. 2008). A
+Europe-wide cross-taxon analysis of CTI showed consistent northward
+shifts of bird and butterfly communities, reflecting the changing
+distribution of species with a preference for high temperatures
+(Devictor et al. 2012). Although functional indices can provide more
+information on the changes in community composition, which and why
+individual species contribute to these observed changes is still
+poorly understood"_
+
+__Limit outlined:__
+
+- No reliable way to distinguish species contributions. 
+- Hard to disentangle effects from climate change from confounding
+  variable. Habitat is taken into account in the GAM. 
+
 ### Lenoir 2013
-Local temperatures inferred from plant communities suggest strong spatial buffering of climate warming across Nor
+
+Local temperatures inferred from plant communities suggest strong
+spatial buffering of climate warming across...
+
 ### Roth 2014
-Plants, birds and butterflies short-term responses of species communities to climate warming
+
+Plants, birds and butterflies short-term responses of species
+communities to climate warming
+
+__The CTI is used to :__ To measure whether communities changed
+towards warm- dwelling species. (As opposed to traditional measure
+such as species richeness because it takes into account
+species-specific sensitivity to temperature). And whether this changes
+remain stable across the altitudinal gradient.
+
+Ils utilisent aussi un CTV (Community temperature variation) qui est
+la standard deviation des STI. Ils s'en servent pour préciser les
+patterns: "_If in a community, there were warm-dwelling species
+invading, the CTV would increase, and if there were cold-dwelling
+species disappearing, the CTV would decrease; in both cases, the CTI
+would increase._"
+
+Ils mappent leurs variations de CTI/CTV à une distance en altitude (à
+la manière de Devictor 2008, sauf qu'ils considèrent la pente
+CTI/altitude comme constante par groupe taxonomique)
+
+Par contre après ils veulent tester si leurs variations de CTI
+normalisées en mètres dépendent de l'altitude (par des LMM). Ce qui du coup est
+assez précaire puisque la normalisation implique que le gradient
+CTI/altitude est constant à mon humble avis...). C'est pas capital
+puisque ce n'est qu'une normalisation donc ça ne changera pas la
+corrélation, mais c'est pas hyper logique.
+
+__Interpretation:__
+- "_Our results are based on the assumption that community temperature
+index (CTI) and community temperature variation (CTV) are accurate
+descriptions of the average and variation of temperature niches of
+species in the local communities. If this assumption is correct, then
+CTI and CTV values of different species groups in local communities
+that experienced the same climatic conditions should be positively
+correlated._" (c'est le cas)
+- bird communities changed towards warm-dwelling species at similar
+rates at all altitudes, but the rate tends to decrease with altitude
+for plants and butterflies. (Hypothèse pour l'expliquer: en altitude
+le micro-climat est plus découplé des gradients généraux et si les
+oiseaux sont plus mobiles et seront plus influencé par la temperature
+que par les conditions microclimatiques. Les plantes (et les papillons
+qui en dépendent) bougent moins.
+
+__Limits outlined__:
+
+- land use could be at the origin of CTI varaition. The only way to
+  disentagle this is to do manipulative experiments testing /à priori/
+  hypothesis.
+
+__Organisms:__ Plants, Birds, Butterflies (Switzerland)
+
+
 ### Zografou 2014
-Signals of climate change in butterfly communities in a Mediterranean protected area
+
+__The CTI is used to see:__ If species are driven out of protected
+areas by global warming.
+
+__Organisms:__ Butterflies (Greece)
+
+
+- _"At transect level, the average Species Temperature Index of all
+  species was weighted by species’ total abundance, in order to estimate
+  a Community Temperature Index for each year. Then the respective
+  transect community temperature indices for the years 1998 and 2011
+  were compared using a Wilcoxon rank sum test, to conclude whether
+  there has been a significant change in butterfly community thermal
+  structure"_ (result: yes,  W = 344, n = 42, P = 0.0036)
+
+- _"Increase of community temperature indices was found in all
+  habitats except for the agricultural areas where the community
+  temperature index had decreased_". About the habitat: "_We attribute
+  this pattern to both the presence of natural hedges and tree lines
+  providing shade at field edges, as well as to irrigation systems,
+  which have recently been found to buffer butterfly communities
+  against the effects of drought in the Mediterranean: Despite their
+  anthropogenic origin, our evidence suggests that cool or moist
+  microhabitats provided by mosaic agricultural landscapes may play a
+  role in supporting butterfly populations under the increased thermal
+  stress of the summer over a period of climate warming._"
+
+- _"To ensure that the CTI change did not result from phenological
+  change, we repeated the process of index calculation for all visits
+  during the summer except for the first in 1998 and the last
+  in 2011. CTI again showed a significant increase between time periods,
+  implying that changes in butterfly community composition were
+  independent of any advancement in mean flight dates by the constituent
+  species."_
+
+- J'ai aucune idée de la façon dont ils mettent leurs barres d'erreur
+  sur les CTI.
+
 
 ### Princé 2014
 
