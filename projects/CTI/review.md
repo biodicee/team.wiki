@@ -273,6 +273,20 @@ particular assembly (the vector of abundances) to a temperature. In
 the CTI we only link each species to a temperature, and the estimation
 is the weighted average of thoses predictions.
 
+The goal is not the same:
+
+- The CTI is made to quantify the effect of temperature changes on
+  assembly composition. It makes sense to focus on the variation of
+  distribution of the thermal trait STI. The CTI is no more than a
+  summary statistics for the trait distribution. Using it as a
+  transfert function is rash to say the least.
+- A transfert function is made to have the best prediction of
+  temperature given an assembly. It makes sense to use the information
+  of the whole assembly as calibration (as a consequence if the
+  temperature can be measured, the difference between this estimate
+  and the true measure can indeed be used as a measure of the
+  inadequacy between assembly and temperature)
+
 ### Violle 2012
 
 Explique les limites des approches qui négligent la
