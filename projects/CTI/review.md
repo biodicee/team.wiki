@@ -231,6 +231,48 @@ Signals of climate change in butterfly communities in a Mediterranean protected 
 ### Bertrand 2011
 Fait un CTI pour les plantes pour s'en servir comme variable de climat
 
+__The CTI-like is used to:__ Infer climatic conditions at a given
+location and time. The differences between plants-reconstructed
+temperatures and climatically reconstructed temperatures could be that
+the reshufflling of plants lags behind the climate changes.
+
+__Organisms:__ Plants (France). 
+
+They create a model of a transfert function, giving the temperature as
+a function of the floristic assemblage. The CTI could be seen as such
+a transfert function, with the training dataset being the European
+atlas, because it effectively link an assemblage of species to a
+temperature. But it is much more sophisticated than that:
+
+They use Weighted averaging partial least squares (WAPLS)
+regression. WAPLS was first described in ter Braak and Juggins (1993)
+and has since become popular in palaeolimnology for reconstructing
+(predicting) environmental values from sub-fossil biological
+assemblages, given a training dataset of modern species and
+envionmental data.
+
+According to them, WAPLS "is an improvement of the Weighted Averaging
+method that used the residual correlations in the species data sets,
+and is based on a multi-component analysis termed Partial Least
+Squares regression41. We used the WA-PLS method as a linearity filter
+of the plant species-temperature relationship."
+
+Then they used a second algorithm:
+
+"We subsequently used the residuals resM1 of this WA-PLS model to
+calibrate a new floristic model based on floAss: resM1 = g(floAss)
+(model 2). We fitted this correlation with BRF (Breiman’s Random
+Forest) regression techniques that incorporate interactions between
+plant species and the non-linear relationship between species and
+temperature." 
+
+The main difference in my opinion between the CTI "transfert function"
+and a real transfert function is that the CTI is not learned on the
+assembly scale: in transfert function the learning task is to link a
+particular assembly (the vector of abundances) to a temperature. In
+the CTI we only link each species to a temperature, and the estimation
+is the weighted average of thoses predictions.
+
 ### Violle 2012
 
 Explique les limites des approches qui négligent la
