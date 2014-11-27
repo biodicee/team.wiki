@@ -227,7 +227,45 @@ Local temperatures inferred from plant communities suggest strong spatial buffer
 Plants, birds and butterflies short-term responses of species communities to climate warming
 ### Zografou 2014
 Signals of climate change in butterfly communities in a Mediterranean protected area
+
 ### Princé 2014
+
+__The CTI is used to:__ test the hypothesis that a changing winter
+climate should favor the formation of winter bird communities
+dominated by warm-adapted species.
+
+__Organisms:__ Wintering birds (USA)
+
+__Limits outlined:__
+
+- _"The analysis of changes in CTI alone; however, does not identify
+which species are most influential in driving changes at the community
+level or shed light on which population dynamics are driving these
+changes (e.g., extinction vs. colonization)."_
+- Climate change might not be the only reson for species shift. 
+
+__Interpretations:__
+
+- The CTI _"measures the balance between low- and high-temperature
+  dwelling species in a com- munity. CTI is derived from individual
+  species’ cli- matic preferences (Species Temperature Index, STI) as
+  measured by the long-term average temperature expe- rienced by a
+  species over its range. If species are shifting polewards in
+  response to a warming climate, then changes in wintering bird CTI
+  could result from either extirpation-driven retractions along the
+  ‘warm’ range boundary and/or colonization-driven expansions along
+  the ‘cold’ range boundary."_
+- _"our second hypothesis was that smaller- bodied species would
+  contribute more strongly to CTI changes because higher
+  surface-area-to-volume ratios make them relatively more sensitive to
+  climatic vari- ability in extreme environments"_
+- Contribution is computed by a jacknife method, remove a species, the
+  contribution of a speices is given by the percentage difference
+  between the slope with and without the focal species. (The slope are
+  computed from the data using a GLMM). Those contributions are then
+  linked to traits (body size). 
+
+
 ### Bertrand 2011
 Fait un CTI pour les plantes pour s'en servir comme variable de climat
 
