@@ -230,8 +230,51 @@ Signals of climate change in butterfly communities in a Mediterranean protected 
 ### Princé 2014
 ### Bertrand 2011
 Fait un CTI pour les plantes pour s'en servir comme variable de climat
+
 ### Violle 2012
-Explique les limites des approches qui négligent la variabilité infraspécifique.
+
+Explique les limites des approches qui négligent la
+variabilité infraspécifique.
+
+"The mean field theory has been widely adopted in trait- based
+community ecology where the focus is on trait differences between
+co-occurring species. Indeed, McGill et al. stated that ‘to be useful
+to community ecology, traits should vary more between than within
+species’."
+
+This article focus on the need of taking into account intrasepific
+variability when studying community assembly. The main argument is
+that this method underestimate niche overlapp and leads to erroneous
+conclusion when using the ecological filters framework (both internal and external).
+
+They identify 6 component of trait variance:
+- IP, variation of trait values among individuals within population;
+- PC, variation of population mean trait values within community;
+- CR , variation of community mean trait values within regional pool;
+- IC, variation of trait values among individuals within community;
+- PR, variation of population mean trait values within regional pool;
+- IR, variation of trait values among individuals within regional pool.
+
+They derive 3 "T-statistics"
+
+- IP/IC : within-population variance conditional within the community,
+  mesure of niche packing and quantifies the strength of internal
+  filtering.
+- IC/IR : community-wide variance relative to the total variance of
+  the regional pool, assessed at the individual level. Quantifies the
+  strengh of the external filtering.
+- PC/PR : Idem but assesed at the population mean level. Allows to
+  identify which filtering process act on sp average or on individual
+  values.
+
+Relier IP/IC à la diversité taxonomique permet de distinguer les
+scénarios niche/neutre/individual variation. En effet quand les niches
+sont plus larges pour un même pool régional la diversité:
+- diminue dans le cadre de la théorie de la niche,
+- ne change pas dans le cadre de la théorie neutre,
+- augmente dans le cadre de la théorie des variations individuelles.
+
+
 
 
 ## Properties and limits of CWM
