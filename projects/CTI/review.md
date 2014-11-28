@@ -213,13 +213,39 @@ closely track changes in summer temperatures.  In all time-series,
 there was a significant 1–3 yr lag between summer temperature and CTI.
 
 
-### Barnagaud  2013
+### Barnagaud 2013
 
-Species’ thermal preferences affect forest bird communities along landscape and local scale habitat gradient
+Species’ thermal preferences affect forest bird communities along
+landscape and local scale habitat gradient
+
+__The CITI is studied to see if__ it vary systematically along
+gradients of forest cover, structure and composition, at both
+landscape and local scales.
+
+__Organisms studied:__ Birds.
+
 
 ### Cheung 2013.
 
 Signature of ocean warming in global fisheries catch
+
+They introduce the MTC (Mean temperature of the catch), it is like the
+CTI but the STI are a median rather than an average on the species
+distribution. 
+
+__They use the MTC to__ characterize the signature of climate-change
+effects on global fisheries catch.
+
+__limits outlined:__ fisheries effort affect MTC ? probably not. (STI not correlated to fish size for instance. 
+
+__interpretation:__
+Overall, our results suggest that change in the composition of marine 
+fisheries catch is significantly related to temperature change in the ocean, 
+with an increasing dominance of catches of warmer waters species at 
+higher latitudes and a decrease in the proportion of catches of subtropical 
+species in the tropics 
+
+
 
 ### Davey 2013
 
@@ -255,6 +281,18 @@ __Limit outlined:__
 
 Local temperatures inferred from plant communities suggest strong
 spatial buffering of climate warming across...
+
+__CiT (Community inferred temperature) are used to:__ see if fine
+grained thermal variability as a role in spatial buffering of climate
+changes outside of mountainous area.
+
+The CiT is computed by linking temperature (locally measured
+-bottum-up- or globally measured -top down-) to Ellenberg averaged
+values (as described in
+[Diekmann 2003](http://www.sciencedirect.com/science/article/pii/S1439179104701437#).
+
+The usage of EaV is more than debated
+[Zelený 2011](http://onlinelibrary.wiley.com/doi/10.1111/j.1654-1103.2011.01366.x/full),
 
 ### Roth 2014
 
