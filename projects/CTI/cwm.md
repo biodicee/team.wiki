@@ -59,7 +59,7 @@ species, by using the difference in the slope of the indices
 (normalized by the initial value of the indices).
 
 
-## Assess robustness of a CWM with a bootstrap.
+## Assess robustness to sampling.
 
 Bootstraping is a off the shelf way to estimate statistical parameters
 of a complicated or unknown underlying distribution. It allows to
@@ -88,10 +88,61 @@ indices to the presence or absence of some species but also to error
 in their relative abundances.
 
 
-## Assess specific contribution with a jacknife-like approach.
+## Assess specific contributions.
+
+As we have seen the usual way to assess specific contribution to a
+variation of CWM is to consider the difference in slopes in this
+indice when. In
+[another document](http://www.eleves.ens.fr/home/doulcier/projects/shift/report/report.html)
+we shown that this method was equivalent to computing:
+
+$$C^*_k = \Delta p_k (t_k - \overline{t_{i \neq k}})$$ 
+
+In the following we derive a new expression for the specific
+contribution, that cannot be interpreted using the jacknife image but
+that have nicer properties.
+
+$$\Delta CWM = \sum_{i=1}^R \t_i \Delta p_i \text{(by linearity of a CWM with respect to relative proportions)} $$
+$$\Delta CWM = \left ( \sum_{i \neq j} \t_i \Delta p_i \right ) - t_i \Delta p_j  $$
+
+As the sum of relative abundances is always one, we have:
+
+$$\sum_i^R \Delta p_i = 0 \leftrightarrow \delta p_j = - \sum_{i \neq j} \delta p_i
+
+Thus:
+$$\Delta CWM = \left ( \sum_{i \neq j} \t_i \Delta p_i \right ) - t_i \sum_{i \neq j}  \delta p_i   $$
+$$\Delta CWM = \sum_{i \neq j} \Delta p_i \t_i(t_i-t_j)   $$
+
+As \\\(\Delta p_j (t_j - t_j) = 0 \\\):
+
+$$\Delta CWM = \sum_i^R \Delta p_i \t_i(t_i-t_j)   $$
+
+As a consequence, we have:
+
+$$R \Delta CWM = \sum_{j=1}{R} \sum_{i=1}{R} \Delta p_i (t_i - t_j)$$
+
+Because the sum is commutative: (thanks Sonia, it is much easier to explain this way!):
+$$R \Delta CWM = \sum_{i=1}{R} \sum_{j=1}{R}  \Delta p_i (t_i - t_j)$$
+$$R \Delta CWM = \sum_{i=1}{R}  \Delta p_i \sum_{j=1}{R}  (t_i - t_j)$$
+$$\Delta CWM = \sum_{i=1}{R}  \Delta p_i \frac{1}{R}\sum_{j=1}{R}  (t_i - t_j)}$$
+$$\Delta CWM = \sum_{i=1}{R}  \Delta p_i \Omega_i = \sum_{i=1}{R} C_k $$
+
+With \\\(\Omega_i\\\) the thermal originality of the species, computed
+as the mean trait difference between this species and the species of
+its community.
+
+The adventages of this new expression are:
+- The sum of all contribution is the CWM variation, they can easily be
+  converted into percent and their sum is 100%, wich was not the case
+  when we where speaking of percent of the initial CWM [Davey 2013].
+- It opens the way to a lot of interesting decomposition of the CWM
+  varitaitons as the contribution of two species is the sum of their
+  contribution. Interesting partitions of the CWM variations would be
+  between the species with positive/negative variation of relative
+  abundances, and species with a positive or negative thermal
+  originality.
 
 
-## CMW without abundances ?
 
 # Link a CWM variation to a environmental parameter variation is deeply rooted into the niche theory
 
