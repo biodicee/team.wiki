@@ -60,11 +60,41 @@ species, by using the difference in the slope of the indices
 
 
 ## Assess robustness of a CWM with a bootstrap.
+
+Bootstraping is a off the shelf way to estimate statistical parameters
+of a complicated or unknown underlying distribution. It allows to
+straighforwardly derive estimates of confidence interval and control
+and check the stability of the results. It is a modern extension of
+the jacknifes approaches.
+
+Bootstraping means computing the indices from multiple re-sampling (as
+many as possible) of the data: as opposed to jackknife methods the
+number of observation in each re-sampling is equal to the initial
+dataset as the draw is made with replacement.
+
+On of the adventages of bootstrap based-method is that we can easily
+derive confidence interval for the CWM: a 95% confidence interval can
+the range in which lies the middle 95% bootstraped values of the
+CWM. This value has the adventage of being easy to explain and to
+interpret. 
+
+Furthermore, as the specific question here is to see if the estimate
+of the CWM is robust to the sampling of the community, we propose to
+do it at the individual level rather than the specific level,
+i.e. rather than doing a multitude of \\\(R\\\) random species draw,
+we would do multiple draw of \\\(N\\\) individuals from the
+dataset. This way we would address not only the robustness of the
+indices to the presence or absence of some species but also to error
+in their relative abundances.
+
+
 ## Assess specific contribution with a jacknife-like approach.
+
+
 ## CMW without abundances ?
 
 # Link a CWM variation to a environmental parameter variation is deeply rooted into the niche theory
 
 # How to take into account information about the variance of the trait.
 
-# Conclusion: CWM to look out for scenarios. 
+# Conclusion: CWM to distinguish scenarios. 
