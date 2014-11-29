@@ -1,4 +1,4 @@
-# Community Weighted Meanings
+# Community Weighted Means review
 A fresh look at a growing family of indexes. 
 
 [[_TOC_]]
