@@ -1,4 +1,4 @@
-# Community Weighted Meanings
+<!-- --- title:  Community Weighted Meanings -->
 A fresh look at a growing family of indexes. 
 
 [(See also the review)](/projects/CTI/review)
@@ -23,5 +23,18 @@ value of the trait in the community:
 
 $$CWM = \sum_{i=1}^R p_i t_i = \frac{1}{N} \sum_{i=1}^R N_i t_i$$
 
-We indeed consider that each individual of a given species \\\(i\\\) as a trait value of \\\(t_i\\\).
+We indeed consider that each individual of a given species \\\(i\\\)
+as a trait value of \\\(t_i\\\), i.e. that there is no intraspecific
+variability.
 
+# Robustness, specific contribution and partition of a CWM.
+
+## Assess robustness of a CWM with a bootstrap.
+## Assess specific contribution with a jacknife-like approach.
+## CMW without abundances ?
+
+# Link a CWM variation to a environmental parameter variation is deeply rooted into the niche theory
+
+# How to take into account information about the variance of the trait.
+
+# Conclusion: CWM to look out for scenarios. 
