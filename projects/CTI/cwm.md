@@ -107,7 +107,7 @@ $$\Delta CWM = \left ( \sum_{i \neq j} t_i \Delta p_i \right ) - t_i \Delta p_j 
 
 As the sum of relative abundances is always one, we have:
 
-$$\sum_i^R \Delta p_i = 0 \leftrightarrow \delta p_j = - \sum_{i \neq j} \delta p_i
+$$\sum_i^R \Delta p_i = 0 \leftrightarrow \delta p_j = - \sum_{i \neq j} \delta p_i $$
 
 Thus:
 $$\Delta CWM = \left ( \sum_{i \neq j} t_i \Delta p_i \right ) - t_i \sum_{i \neq j}  \delta p_i   $$
@@ -124,7 +124,7 @@ $$R \Delta CWM = \sum_{j=1}^R \sum_{i=1}^R \Delta p_i (t_i - t_j)$$
 Because the sum is commutative: (thanks Sonia, it is much easier to explain this way!):
 $$R \Delta CWM = \sum_{i=1}^R \sum_{j=1}^R  \Delta p_i (t_i - t_j)$$
 $$R \Delta CWM = \sum_{i=1}^R  \Delta p_i \sum_{j=1}^R  (t_i - t_j)$$
-$$\Delta CWM = \sum_{i=1}^R  \Delta p_i \frac{1}{R}\sum_{j=1}^{R}  (t_i - t_j)}$$
+$$\Delta CWM = \sum_{i=1}^R  \Delta p_i \frac{1}{R}\sum_{j=1}^{R}  (t_i - t_j) $$
 $$\Delta CWM = \sum_{i=1}^R  \Delta p_i \Omega_i = \sum_{i=1}^{R} C_k $$
 
 With \\\(\Omega_i\\\) the thermal originality of the species, computed
