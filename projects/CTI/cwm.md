@@ -107,7 +107,7 @@ $$\Delta CWM = \left ( \sum_{i \neq j} t_i \Delta p_i \right ) - t_i \Delta p_j 
 
 As the sum of relative abundances is always one, we have:
 
-$$\sum_i^R \Delta p_i = 0 \leftrightarrow \delta p_j = - \sum_{i \neq j} \delta p_i $$
+$$\sum_i^R \Delta p_i = 0 \Leftrightarrow \Delta p_j = - \sum_{i \neq j} \Delta p_i $$
 
 Thus:
 $$\Delta CWM = \left ( \sum_{i \neq j} t_i \Delta p_i \right ) - t_i \sum_{i \neq j}  \delta p_i   $$
