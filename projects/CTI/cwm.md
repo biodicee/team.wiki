@@ -96,7 +96,7 @@ indice when. In
 [another document](http://www.eleves.ens.fr/home/doulcier/projects/shift/report/report.html)
 we shown that this method was equivalent to computing:
 
-$$C^*_k = \Delta p_k (t_k - \overline{t_{i \neq k}})$$ 
+$$ C_k' = \Delta p_k (t_k - \overline{t_{i \neq k}}) $$ 
 
 In the following we derive a new expression for the specific
 contribution, that cannot be interpreted using the jacknife image but
@@ -122,8 +122,8 @@ As a consequence, we have:
 $$R \Delta CWM = \sum_{j=1}^R \sum_{i=1}^R \Delta p_i (t_i - t_j)$$
 
 Because the sum is commutative: (thanks Sonia, it is much easier to explain this way!):
-$$R \Delta CWM = \sum_{i=1}^R \sum_{j=1^R  \Delta p_i (t_i - t_j)$$
-$$R \Delta CWM = \sum_{i=1}^R  \Delta p_i \sum_{j=1^R  (t_i - t_j)$$
+$$R \Delta CWM = \sum_{i=1}^R \sum_{j=1}^R  \Delta p_i (t_i - t_j)$$
+$$R \Delta CWM = \sum_{i=1}^R  \Delta p_i \sum_{j=1}^R  (t_i - t_j)$$
 $$\Delta CWM = \sum_{i=1}^R  \Delta p_i \frac{1}{R}\sum_{j=1}^{R}  (t_i - t_j)}$$
 $$\Delta CWM = \sum_{i=1}^R  \Delta p_i \Omega_i = \sum_{i=1}^{R} C_k $$
 
