@@ -5,7 +5,7 @@ A fresh look at a growing family of indexes.
 
 [[_TOC_]]
 
-# Introduction: sum up the information of the trait value distribution.
+# Introduction: sum up the information of the trait value distribution
 
 The CTI (and by extension other indices like this one like the Mean
 Catch Temperature [Cheng2013], the community weigted lattitude
@@ -31,7 +31,7 @@ We indeed consider that each individual of a given species \\\(i\\\)
 as a trait value of \\\(t_i\\\), i.e. that there is no intraspecific
 variability.
 
-# Robustness, specific contribution and partition of a CWM.
+# Robustness, specific contribution and partition of a CWM
 
 The observation of a variation in a community weighted means leads to a
 series of legitimate questions:
@@ -59,7 +59,7 @@ species, by using the difference in the slope of the indices
 (normalized by the initial value of the indices).
 
 
-## Assess robustness to sampling.
+## Assess robustness to sampling
 
 Bootstraping is a off the shelf way to estimate statistical parameters
 of a complicated or unknown underlying distribution. It allows to
@@ -88,7 +88,7 @@ indices to the presence or absence of some species but also to error
 in their relative abundances.
 
 
-## Assess specific contributions.
+## Assess specific contributions
 
 As we have seen the usual way to assess specific contribution to a
 variation of CWM is to consider the difference in slopes in this
@@ -146,6 +146,6 @@ The adventages of this new expression are:
 
 # Link a CWM variation to a environmental parameter variation is deeply rooted into the niche theory
 
-# How to take into account information about the variance of the trait.
+# How to take into account information about the variance of the trait
 
-# Conclusion: CWM to distinguish scenarios. 
+# Conclusion: CWM to distinguish scenarios
