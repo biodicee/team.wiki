@@ -102,30 +102,30 @@ In the following we derive a new expression for the specific
 contribution, that cannot be interpreted using the jacknife image but
 that have nicer properties.
 
-$$\Delta CWM = \sum_{i=1}^R \t_i \Delta p_i \text{(by linearity of a CWM with respect to relative proportions)} $$
-$$\Delta CWM = \left ( \sum_{i \neq j} \t_i \Delta p_i \right ) - t_i \Delta p_j  $$
+$$\Delta CWM = \sum_{i=1}^R t_i \Delta p_i \text{(by linearity of a CWM with respect to relative proportions)} $$
+$$\Delta CWM = \left ( \sum_{i \neq j} t_i \Delta p_i \right ) - t_i \Delta p_j  $$
 
 As the sum of relative abundances is always one, we have:
 
 $$\sum_i^R \Delta p_i = 0 \leftrightarrow \delta p_j = - \sum_{i \neq j} \delta p_i
 
 Thus:
-$$\Delta CWM = \left ( \sum_{i \neq j} \t_i \Delta p_i \right ) - t_i \sum_{i \neq j}  \delta p_i   $$
-$$\Delta CWM = \sum_{i \neq j} \Delta p_i \t_i(t_i-t_j)   $$
+$$\Delta CWM = \left ( \sum_{i \neq j} t_i \Delta p_i \right ) - t_i \sum_{i \neq j}  \delta p_i   $$
+$$\Delta CWM = \sum_{i \neq j} \Delta p_i (t_i-t_j)   $$
 
 As \\\(\Delta p_j (t_j - t_j) = 0 \\\):
 
-$$\Delta CWM = \sum_i^R \Delta p_i \t_i(t_i-t_j)   $$
+$$\Delta CWM = \sum_i^R \Delta p_i (t_i-t_j)   $$
 
 As a consequence, we have:
 
-$$R \Delta CWM = \sum_{j=1}{R} \sum_{i=1}{R} \Delta p_i (t_i - t_j)$$
+$$R \Delta CWM = \sum_{j=1}^R \sum_{i=1}^R \Delta p_i (t_i - t_j)$$
 
 Because the sum is commutative: (thanks Sonia, it is much easier to explain this way!):
-$$R \Delta CWM = \sum_{i=1}{R} \sum_{j=1}{R}  \Delta p_i (t_i - t_j)$$
-$$R \Delta CWM = \sum_{i=1}{R}  \Delta p_i \sum_{j=1}{R}  (t_i - t_j)$$
-$$\Delta CWM = \sum_{i=1}{R}  \Delta p_i \frac{1}{R}\sum_{j=1}{R}  (t_i - t_j)}$$
-$$\Delta CWM = \sum_{i=1}{R}  \Delta p_i \Omega_i = \sum_{i=1}{R} C_k $$
+$$R \Delta CWM = \sum_{i=1}^R \sum_{j=1^R  \Delta p_i (t_i - t_j)$$
+$$R \Delta CWM = \sum_{i=1}^R  \Delta p_i \sum_{j=1^R  (t_i - t_j)$$
+$$\Delta CWM = \sum_{i=1}^R  \Delta p_i \frac{1}{R}\sum_{j=1}^{R}  (t_i - t_j)}$$
+$$\Delta CWM = \sum_{i=1}^R  \Delta p_i \Omega_i = \sum_{i=1}^{R} C_k $$
 
 With \\\(\Omega_i\\\) the thermal originality of the species, computed
 as the mean trait difference between this species and the species of
@@ -141,7 +141,6 @@ The adventages of this new expression are:
   between the species with positive/negative variation of relative
   abundances, and species with a positive or negative thermal
   originality.
-
 
 
 # Link a CWM variation to a environmental parameter variation is deeply rooted into the niche theory
