@@ -2,6 +2,7 @@
 
    * [[The team | overview/about_team ]]
    * [[The projects | overview/about_projects ]]
+     * GBIF challenge: [[ tools | projects/ENC/tools-for-GBIF-data ]]
    * [[Infrastructure | overview/about_infrastructure ]]
    * [[The wiki | overview/use_labdocs ]]
 
