@@ -39,8 +39,8 @@ We want the method to have the following properties
 
 - discretization of the parameter's hypercube into levels
 - Random walk into the hypercube (changing each component only once in each walk)
-- Measure elementary effect each time $(y(xi +\delta xi) - y(xi))$
-- Do a scatter plot with $E(|ee|)$ as x-axis and V(ee) as y-axis for each parameter.
+- Measure elementary effect each time \\\( (y(xi +\delta xi) - y(xi)) \\\)
+- Do a scatter plot with  \\\( E(|ee|) \\\) as x-axis and V(ee) as y-axis for each parameter.
 
 The x-axis gives the importance of the parameter.
 The y-axis gives its "non-linearity"/interference.
