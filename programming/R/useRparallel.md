@@ -146,7 +146,7 @@ ubuWorker <- list(host = "162.38.184.54", user = "<username>",
 
 In the particular case of our workstation, it reads: 
 
-```
+```r
 workstation <- list(host = "162.38.184.118", user = "<username>",
          rscript = "/usr/lib/R/bin/Rscript",
 		 snowlib = "/usr/lib/R/library/")
@@ -154,7 +154,7 @@ workstation <- list(host = "162.38.184.118", user = "<username>",
 
 For Windows computers it is something like: 
 
-```
+```r
 winWorker <- list(host = "162.38.184.63", user = "<username>"
 				rscript = "C:/R/R-2.15.3/bin/x64/Rscript.exe", 
 				snowlib = "C:/R/R-2.15.3/library")
@@ -162,7 +162,7 @@ winWorker <- list(host = "162.38.184.63", user = "<username>"
  
 After setting these, you can compile a workerlist using several nodes with the same specifications, and fire up the cluster. Note, that you now might need to specify the master adress, if you adress nodes on a different computer, so each worker knows were to report back. Before running foreach loops, you need to register the cluster for use with the *foreach* package. **Don't forget to shut down the cluster after use!**
 
-```
+```r
 workerlist <- rep(list(workstation), times = 20)
 cl <- makeSOCKcluster(workerlist, master = "your.ip.adress")
 registerDoSNOW(cl)
@@ -174,7 +174,7 @@ stopCluster(cl)
 
 Of course you can combine different nodes to one big cluster. 
 
-```
+```r
 workerlist <- c( 
 				rep(list(workstation), times = 20), 
 				rep(list(ubuWorker), times = 3),
@@ -194,7 +194,7 @@ Once the cluster is created by `makeSOCKcluster()` you can check its structure w
 
 However, there are limitations for this kind of parallelisation. If you save the output of each iteration into a file, the destination needs to be specified to be on the clusters master computer. Otherwise, the output will be saved on the different computers and need to be collected afterwards. The tasks best suited for this kind of cluster are tasks that produce a combined output into a single R-object. By default, `foreach()` is collecting all the nodes' output in one list object. The output  of a single iteration must be specified using `return()`. It is also good practice to clear the occupied memory after each iteration using R's garbage collection `gc()`.
  
-```
+```r
 foreach(i = 1:100) %dopar% {  
 
 	temp <- rnorm(10)
@@ -206,7 +206,7 @@ foreach(i = 1:100) %dopar% {
  
 This saves a list object with all the collected returns: 
 
-```
+```r
 > listoutput
 [[1]]
  [1] -1.2329679  0.2285091  1.1509093  0.6880026 -0.3177907  0.4330497
@@ -237,7 +237,7 @@ This saves a list object with all the collected returns:
 
 Depending on the type of content you might want to combine the output of the foreach loop. You can specify how that should be done by using the `.combine` parameter of `foreach()` to bind the returns as rows in a `data.frame` table object. 
 
-```
+```r
 foreach(i = 1:43, .combine = "rbind") %dopar% {  
 
 	temp <- rnorm(5)
@@ -247,7 +247,7 @@ foreach(i = 1:43, .combine = "rbind") %dopar% {
 } -> dataframeoutput
 ```
 
-```
+```r
 > dataframeoutput
                  [,1]        [,2]        [,3]        [,4]          [,5]
 result.1   0.30429707 -0.09549955 -0.06769123  0.44828502 -1.2775854271
