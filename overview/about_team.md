@@ -48,6 +48,8 @@ Alain Danet
 
 Pierre Gaüzere 
 --------------
+- website: [http://www.pierregauzere.com](http://www.pierregauzere.com)
+- e-mail: [pierre.gauzere@gmail.com](pierre.gauzere@gmail.com)
 
 Guilhem Doulcier 
 ----------------
