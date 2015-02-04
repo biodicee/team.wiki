@@ -138,8 +138,8 @@ If starting the cluster from a Windows mashine, several extra steps are necessar
 ###  
 This is very similar to setting up a local cluster for parallel computing. While for a local cluster all processes are started on `localhost`, now the single nodes, a.k.a. the workers, need to be specified more precisely including their adress on the network, the username to log-in with, as well as the location of the Rscript executable and the snow package. This looks very different depending on the computer and operating system they are running on. For a remote Ubuntu-system with IP adress `162.38.184.54` and a user-account called *<username>* that you can [access passwordless via ssh using a public-private key](http://162.38.184.118/gitlist/labdocs.git/blob/master/useSSH.md), this would be: 
 
-```
-ubuWorker <-  list(host = "162.38.184.54", user = "<username>",
+```r
+ubuWorker <- list(host = "162.38.184.54", user = "<username>",
          rscript = "/<path>/<to>/R/bin/Rscript",
 		 snowlib = "/<path>/<to>/R/library/")
 ```	
@@ -147,7 +147,7 @@ ubuWorker <-  list(host = "162.38.184.54", user = "<username>",
 In the particular case of our workstation, it reads: 
 
 ```
-workstation <-  list(host = "162.38.184.118", user = "<username>",
+workstation <- list(host = "162.38.184.118", user = "<username>",
          rscript = "/usr/lib/R/bin/Rscript",
 		 snowlib = "/usr/lib/R/library/")
 ```
