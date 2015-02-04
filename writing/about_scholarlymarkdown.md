@@ -69,19 +69,27 @@ Of course in the first place RStudio is a integrated development environment for
 
 There is a built in template and example that gets you started with a dynamic report in RStudio. Choose 'new file' and then 'R Markdown', which allows you to chose from templates for documents, presentations, and Shiny apps. You also can load own templates. 
 
-Each file needs a yaml header 
+#### configurations
+
+Each file needs a yaml header, with the default settings
 
 ```markdown
 ---
-title: "Untitled"
-author: "Florian Schneider"
+title: "Title of Document"
+author: "Firstname Lastname"
 date: "Tuesday, February 03, 2015"
 output: html_document
 ---
 ```
 
+But many options are available here. The gears symbol opens a graphical user interface to select options, e.g. pdf output, word output, default size of figures, etc. You also can specify own templates for $\LaTeX$ or the bibliography and citation style (see [documentation](http://rmarkdown.rstudio.com/authoring_bibliographies_and_citations.html)). 
 
-## Markdown flavours
 
-There are many programs that allow writing markdown, but they rely mostly on the same parsers, i.e. programs that translate Markdown into html (mostly) and other formats. 
+#### chose your output
+
+You can structure your document in plain markdown syntax. Once you klick on 'Knit HTML', 'Knit PDF', 'Knit Word' the document will be created in the respective format. It is easy to switch between different types of output. That means you can generate quickly a pdf and a word document from the same text and data. That makes collaboration easy with people who do not like to work in plain text formats, but prefer commenting and reviewing in word. Also it is easy to create the output required by the journal. 
+
+#### code chunks
+
+The most amazing feature is that you can embed R code 'chunks' that will be executed to generate statistics and figures on the fly and embed them in the document. That way, your manuscript will be always up to date if you have to change something on the data or the statistical analyses. See the [documentation](http://rmarkdown.rstudio.com/authoring_rcodechunks.html).
 
