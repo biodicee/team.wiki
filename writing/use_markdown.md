@@ -79,7 +79,7 @@ GitHub flavoured Markdown is a bit more ambitious by providing a *fenced* code b
 
 		GitHub flavoured code boxes additionally enable also the specification of a programming language for syntax highlighting. Very fancy.
 
-		```r
+		``````r
 		a <- c(23,21,24,53,12,34)
 		mean(a)
 		sd(a)
