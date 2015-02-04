@@ -74,12 +74,12 @@ Much more important is the embedding of code blocks that appear highlighted in a
 			 $ sd(a)
 
 		It is important to keep one empty line before and after a code block.
-<!--
+
 GitHub flavoured Markdown is a bit more ambitious by providing a *fenced* code block which is labelled by a tripple backtick.
 
 		GitHub flavoured code boxes additionally enable also the specification of a programming language for syntax highlighting. Very fancy.
 
-		``` R
+		```r
 		a <- c(23,21,24,53,12,34)
 		mean(a)
 		sd(a)
@@ -87,12 +87,12 @@ GitHub flavoured Markdown is a bit more ambitious by providing a *fenced* code b
 
 The latter will produce an outcome like this:
 
-``` R
+```r
 a <- c(23,21,24,53,12,34)
 mean(a)
 sd(a)
 ```
--->
+
 
 ## Math
 
