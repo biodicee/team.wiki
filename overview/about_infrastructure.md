@@ -28,4 +28,5 @@ The workstation has an own section in the labdocs describing how to use these ca
 
 ## ISEM cluster
 
-We have access to the ISEM cluster.
+We have access to the ISEM cluster. For more information, check:
+http://kimura.univ-montp2.fr/calcul_isem/
