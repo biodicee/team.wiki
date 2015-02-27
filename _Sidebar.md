@@ -27,6 +27,8 @@
 ### [[Modelling | modelling  ]]
 * [[Sensitivity Analysis | modelling/Sensitivity-Analysis]]
 
+### [[Theory | Theory ]]
+
 ### [[Version control | about_versioncontrol ]]
 
    * [[Git | versioncontrol/about_git ]]
