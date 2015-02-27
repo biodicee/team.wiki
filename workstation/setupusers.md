@@ -53,3 +53,18 @@ http://www.cyberciti.biz/faq/howto-linux-add-user-to-group/
 	removes the user and his home directory. you will be reminded that the group of the user remains without members. So also delete the group:
 
 		$ sudo delgroup [user]
+
+###   monitoring
+
+-     check which users are existing
+
+		cut -d: -f1 /etc/passwd
+
+-     see login attempts
+
+                sudo less /var/log/auth.log
+
+It is possible that a botnet tries to break into the workstation, which you recognise by secondly failed logins. The probability that the hack cracks the barrier is marginal, since only login via SSH with private-public key authentication is enabled. 
+
+ 
+
