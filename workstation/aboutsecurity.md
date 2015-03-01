@@ -104,7 +104,7 @@ In case of a brute-force attack, it is easy to add the IP adress of the attackin
 sudo ufw deny proto tcp from 61.178.42.254 to any port 22
 ```
 
-Resources: [How to Geek: How to Configure Ubuntu Firewall](http://www.howtogeek.com/115116/how-to-configure-ubuntus-built-in-firewall/) , [Ubuntu Wiki: Uncomplicated Firewall](https://wiki.ubuntu.com/UncomplicatedFirewall)
+Resources: [How to Geek: How to Configure Ubuntu Firewall](http://www.howtogeek.com/115116/how-to-configure-ubuntus-built-in-firewall/) , [Ubuntu Wiki: Uncomplicated Firewall](https://wiki.ubuntu.com/UncomplicatedFirewall), [Ubuntu Server guide: Firewall](https://help.ubuntu.com/12.04/serverguide/firewall.html)
 
 ### Troubleshooting
 
