@@ -22,7 +22,7 @@
 
 ### Publishing
 
-   * [[ Licensing | publishing/licensing ]]
+   * [[ Licenses | publishing/licenses ]]
 
 ### [[Programming | programming  ]]
 
