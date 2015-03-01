@@ -62,6 +62,49 @@ Outcommenting this line or replacing `no` with `yes` will enable the password lo
 
     sudo service ssh reload
     
+
+### Check authlog of ssh
+
+Users authenticate to the workstation using ssh protocol. The workstation is visible to the public under its fix IP.  To check that no irregular activities are happening or brute force attacks are undertaken, it is recommended to check the log regularly.
+
+    sudo less /var/log/auth.log
+
+this returns a list of all attempted logins and more 
+
+- break in attempt
+
+```
+lz.gs.dynamic.163data.com.cn [61.178.42.254] failed - POSSIBLE BREAK-IN ATTEMPT!
+Mar  1 14:48:34 kefi118 sshd[14689]: Invalid user test from 61.178.42.254
+Mar  1 14:48:34 kefi118 sshd[14689]: input_userauth_request: invalid user test [preauth]
+```
+
+
+### firewall
+
+Ubuntu has a built in firewall that is configured on the workstation to allow ssh connections on port 22, disable outgoing ssh calls, etc.
+
+See the status of the firewall by calling 
+
+    sudo ufw status
+
+To configure it, we set
+
+```
+$ sudo ufw allow ssh/tcp
+$ sudo ufw logging on
+$ sudo ufw enable
+$ sudo ufw status
+```
+
+In case of a brute-force attack, it is easy to add the IP adress of the attacking computer to the firewalls blacklist
+
+```
+sudo ufw deny proto tcp from 61.178.42.254 to any port 22
+```
+
+Resources: [How to Geek: How to Configure Ubuntu Firewall](http://www.howtogeek.com/115116/how-to-configure-ubuntus-built-in-firewall/) , [Ubuntu Wiki: Uncomplicated Firewall](https://wiki.ubuntu.com/UncomplicatedFirewall)
+
 ### Troubleshooting
 
 If your ssh connection still does not work without promting a password or with the response
