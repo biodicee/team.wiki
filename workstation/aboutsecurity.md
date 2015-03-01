@@ -73,7 +73,7 @@ this returns a list of all attempted logins and more
 
 - break in attempt
 
-```
+```bash
 lz.gs.dynamic.163data.com.cn [61.178.42.254] failed - POSSIBLE BREAK-IN ATTEMPT!
 Mar  1 14:48:34 kefi118 sshd[14689]: Invalid user test from 61.178.42.254
 Mar  1 14:48:34 kefi118 sshd[14689]: input_userauth_request: invalid user test [preauth]
@@ -90,16 +90,17 @@ See the status of the firewall by calling
 
 To configure it, we set
 
-```
+```bash
 $ sudo ufw allow ssh/tcp
+$ sudo ufw allow 80 
 $ sudo ufw logging on
 $ sudo ufw enable
 $ sudo ufw status
 ```
-
+This enables access on ports 20 (ssh) and 80 (http, for wiki and internal websites). It activates logging and activates the firewall. 
 In case of a brute-force attack, it is easy to add the IP adress of the attacking computer to the firewalls blacklist
 
-```
+```bash
 sudo ufw deny proto tcp from 61.178.42.254 to any port 22
 ```
 
