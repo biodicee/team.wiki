@@ -19,6 +19,11 @@
    * [[Grammar | writing/writing-grammar ]]
    * [[Writing and version control | writing/use_versioncontrol_writing ]]
 
+
+### Publishing
+
+   * [[ Licensing | publishing/licensing ]]
+
 ### [[Programming | programming  ]]
 
 * [[Python | programming/python]]
