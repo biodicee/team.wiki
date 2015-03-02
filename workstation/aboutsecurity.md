@@ -35,7 +35,7 @@ The university can set restrictions about from which network layers the ports of
 
 Those restrictions can be lifted by request. The IT desk of the ISEM (Yannick Frontera) is the right adress for that. But it will need to be justified and the full liability will be with us.
 
-Currently, the port 80 of the workstation for http connections is open to the local network of the equipe (IP range 162.38.184.0 - 162.38.184.255) as well as for the VPN (IP range 162.38.106.0 -- 162.38.106.255). This allows accessing the gitlist and labdocs websites from within those IP ranges. 
+Currently, the port 80 of the workstation for http connections is open to the local network of the equipe (IP range 162.38.184.0 - 162.38.184.255) as well as for the VPN (IP range 162.38.106.0 -- 162.38.106.255). This allows accessing the wiki websites from within those IP ranges. 
 
 
 ### VPN 
@@ -183,10 +183,10 @@ maxretry = 3
 
 ```
 
-Here, it is important to whitelist our own IPs and/or the IP range of the university local and VPN network. Also we raise the bantime, i.e. the time an IP will be blocked, to one hour. The maximal number of retries before an IP will be banned remains 3, but it could even be set to 1, since we only authenticate by private/public key pair, which will never fail. 
+Here, it is important to whitelist our own IPs and/or the IP range of the university local ISEM (162.38.184.0/8) and VPN (162.38.106.0/8) network. Also we raise the bantime, i.e. the time an IP will be blocked, to one hour. The maximal number of retries before an IP will be banned remains 3, but it could even be set to 1, since we only authenticate by private/public key pair, which will never fail. 
 
 ```bash
-ignoreip = 127.0.0.1/8 162.38.184.88 162.38.0.0/16
+ignoreip = 127.0.0.1/8 162.38.184.88 162.38.184.0/8 162.38.106.0/8
 bantime  = 3600
 maxretry = 3
 ```
