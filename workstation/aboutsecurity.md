@@ -188,10 +188,14 @@ ignoreip = 127.0.0.1/8 162.38.184.88 162.38.0.0/16
 bantime  = 3600
 maxretry = 3
 ```
+Now just restart fail2ban and we are done.
 
+```bash
+sudo service fail2ban restart
+```
 This should help keeping our authlog clean. 
 
-Resources: [digitalocean howto: fail2ban](https://www.digitalocean.com/community/tutorials/how-to-protect-ssh-with-fail2ban-on-ubuntu-12-04)
+Resources: [digitalocean howto: fail2ban](https://www.digitalocean.com/community/tutorials/how-to-protect-ssh-with-fail2ban-on-ubuntu-12-04), [fail2ban website](http://www.fail2ban.org)
 
 ### Troubleshooting
 
