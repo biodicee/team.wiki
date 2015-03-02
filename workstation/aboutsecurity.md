@@ -71,14 +71,49 @@ Users authenticate to the workstation using ssh protocol. The workstation is vis
 
 this returns a list of all attempted logins and more 
 
-- break in attempt
+Typically you would see activities of CRON jobs, which is normal. But it also is likely you see break in attempts
 
 ```bash
 lz.gs.dynamic.163data.com.cn [61.178.42.254] failed - POSSIBLE BREAK-IN ATTEMPT!
 Mar  1 14:48:34 kefi118 sshd[14689]: Invalid user test from 61.178.42.254
 Mar  1 14:48:34 kefi118 sshd[14689]: input_userauth_request: invalid user test [preauth]
 ```
+or 
 
+```bash
+Mar  1 16:52:03 kefi118 sshd[11046]: Invalid user shoutcast from 81.92.149.33
+Mar  1 16:52:03 kefi118 sshd[11046]: input_userauth_request: invalid user shoutcast [preauth]
+Mar  1 16:52:03 kefi118 sshd[11046]: Received disconnect from 81.92.149.33: 11: Bye Bye [preauth]
+Mar  1 16:52:03 kefi118 sshd[11050]: Invalid user shoutcast from 81.92.149.33
+Mar  1 16:52:03 kefi118 sshd[11050]: input_userauth_request: invalid user shoutcast [preauth]
+Mar  1 16:52:03 kefi118 sshd[11050]: Received disconnect from 81.92.149.33: 11: Bye Bye [preauth]
+Mar  1 16:52:03 kefi118 sshd[11058]: Invalid user tamara from 81.92.149.33
+Mar  1 16:52:03 kefi118 sshd[11058]: input_userauth_request: invalid user tamara [preauth]
+Mar  1 16:52:03 kefi118 sshd[11058]: Received disconnect from 81.92.149.33: 11: Bye Bye [preauth]
+Mar  1 16:52:04 kefi118 sshd[11061]: Invalid user tamara from 81.92.149.33
+Mar  1 16:52:04 kefi118 sshd[11061]: input_userauth_request: invalid user tamara [preauth]
+Mar  1 16:52:04 kefi118 sshd[11061]: Received disconnect from 81.92.149.33: 11: Bye Bye [preauth]
+Mar  1 16:52:04 kefi118 sshd[11070]: Invalid user postgr3s from 81.92.149.33
+Mar  1 16:52:04 kefi118 sshd[11070]: input_userauth_request: invalid user postgr3s [preauth]
+Mar  1 16:52:04 kefi118 sshd[11070]: Received disconnect from 81.92.149.33: 11: Bye Bye [preauth]
+Mar  1 16:52:05 kefi118 sshd[11073]: Invalid user monica from 81.92.149.33
+Mar  1 16:52:05 kefi118 sshd[11073]: input_userauth_request: invalid user monica [preauth]
+Mar  1 16:52:05 kefi118 sshd[11073]: Received disconnect from 81.92.149.33: 11: Bye Bye [preauth]
+Mar  1 16:52:05 kefi118 sshd[11081]: Invalid user monica from 81.92.149.33
+Mar  1 16:52:05 kefi118 sshd[11081]: input_userauth_request: invalid user monica [preauth]
+Mar  1 16:52:05 kefi118 sshd[11081]: Received disconnect from 81.92.149.33: 11: Bye Bye [preauth]
+Mar  1 16:52:06 kefi118 sshd[11084]: Invalid user svn from 81.92.149.33
+Mar  1 16:52:06 kefi118 sshd[11084]: input_userauth_request: invalid user svn [preauth]
+Mar  1 16:52:06 kefi118 sshd[11084]: Received disconnect from 81.92.149.33: 11: Bye Bye [preauth]
+Mar  1 16:52:06 kefi118 sshd[11088]: Invalid user addicted from 81.92.149.33
+Mar  1 16:52:06 kefi118 sshd[11088]: input_userauth_request: invalid user addicted [preauth]
+Mar  1 16:52:06 kefi118 sshd[11088]: Received disconnect from 81.92.149.33: 11: Bye Bye [preauth]
+Mar  1 16:52:06 kefi118 sshd[11096]: Invalid user redirecte from 81.92.149.33
+```
+
+Those repeat multiple times a second, trying different configurations like user names or ports. The calls are coming from regularly changing IPs which indicates that they are executed by computers of a botnet. A classical brute-force attack. But there is nothing to worry about. Since we disabled password authentication, such an attempt is futile. Still, it completely spams our authlog and obscures all other activity that are going on at the doorstep of the workstation. 
+
+Thus, we want to block those attacks by using a firewall and a little tool called 'fail2ban'.
 
 ### firewall
 
@@ -92,7 +127,8 @@ To configure it, we set
 
 ```bash
 $ sudo ufw allow ssh/tcp
-$ sudo ufw allow 80 
+$ sudo ufw allow 80/tcp
+$ sudo ufw allow www
 $ sudo ufw logging on
 $ sudo ufw enable
 $ sudo ufw status
@@ -103,8 +139,59 @@ In case of a brute-force attack, it is easy to add the IP adress of the attackin
 ```bash
 sudo ufw deny proto tcp from 61.178.42.254 to any port 22
 ```
+Just in case, this is how to disable the firewall:
+
+```bash
+$ sudo ufw disable
+```
 
 Resources: [How to Geek: How to Configure Ubuntu Firewall](http://www.howtogeek.com/115116/how-to-configure-ubuntus-built-in-firewall/) , [Ubuntu Wiki: Uncomplicated Firewall](https://wiki.ubuntu.com/UncomplicatedFirewall), [Ubuntu Server guide: Firewall](https://help.ubuntu.com/12.04/serverguide/firewall.html)
+
+### fail2ban
+
+Since the bots will imediately switch to another IP address once they are blocked, adding IPs to the blacklist manually is not a solution. We are going to use an automated tool that identifies malicius login attempts and adds them to a blacklist, called fail2ban.
+
+Install is easy:
+
+```bash
+$ sudo apt-get install fail2ban 
+```
+
+Then make a copy of the default configuration file, that fail2ban is going to use
+
+```bash
+$ sudo cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
+```
+
+and modify the settings 
+
+```bash
+$ sudo nano /etc/fail2ban/jail.local
+```
+
+The nano editor shows you the defaults
+
+```bash
+[DEFAULT]
+
+# "ignoreip" can be an IP address, a CIDR mask or a DNS host
+ignoreip = 127.0.0.1/8
+bantime  = 600
+maxretry = 3
+
+```
+
+Here, it is important to whitelist our own IPs and/or the IP range of the university local and VPN network. Also we raise the bantime, i.e. the time an IP will be blocked, to one hour. The maximal number of retries before an IP will be banned remains 3, but it could even be set to 1, since we only authenticate by private/public key pair, which will never fail. 
+
+```bash
+ignoreip = 127.0.0.1/8 162.38.184.88 162.38.0.0/16
+bantime  = 3600
+maxretry = 3
+```
+
+This should help keeping our authlog clean. 
+
+Resources: [digitalocean howto: fail2ban](https://www.digitalocean.com/community/tutorials/how-to-protect-ssh-with-fail2ban-on-ubuntu-12-04)
 
 ### Troubleshooting
 
