@@ -127,6 +127,8 @@ To configure it, we set
 
 ```bash
 $ sudo ufw allow ssh/tcp
+$ sudo ufw allow 20
+$ sudo ufw allow 21
 $ sudo ufw allow 80/tcp
 $ sudo ufw allow www
 $ sudo ufw logging on
