@@ -10,7 +10,7 @@ If you get your local copy of the lab wiki, you can access it when travelling or
 
 ## run locally on your computer
 
-Unfortunately, due to some dependency, gollum is incompatible with windows and will only run on decent operating systems. On Linux and Mac, after cloning the wiki to your own computer, you can run it with invoking `gollum` in your labdocs directory. It will then be accessible through your webbrowser under `localhost:4567`. By default, math and file uploads are not supported. If you want to have it available, launch gollum by typing
+Unfortunately, due to some dependency, gollum is **incompatible with windows** and will only run on UNIX operating systems. On Linux and Mac, after cloning the wiki to your own computer, you can run it with invoking `gollum` in your labdocs directory. It will then be accessible through your webbrowser under `localhost:4567`. By default, math and file uploads are not supported. If you want to have it available, launch gollum by typing
 
     gollum --mathjax --allow-uploads page
 
