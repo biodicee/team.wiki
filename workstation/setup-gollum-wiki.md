@@ -30,7 +30,7 @@ To see a list of all screens open in the background: `screen -ls`. To return to 
 
 ## Details
 
-The labdocs wiki is served by the gollums integrated Sinatra webserver to `localhost:4567` which means, it is available from anywhere within the ISEM network and via VPN by navigating in the browser to `http://162.38.184.118:4567`. The university firewall blocks all ports on that IP to the outside world. For access from outside the university, we can use the VPN access at ISEM which allows adressing port 80 on our workstation (i.e. the port for regular http websites). Thus, the gollum wiki is forwarded to `http://162.38.184.118/wiki` using apache2 mod_proxy. The http.conf of the apache server contains: 
+The labdocs wiki is served by the gollums integrated Sinatra webserver to `localhost:4567` which means, it is available from anywhere within the ISEM network and via VPN by navigating in the browser to `http://162.38.184.118:4567`. The university firewall blocks all ports on that IP to the outside world. For access from outside the university, we can use the VPN access at ISEM which allows adressing port 80 on our workstation (i.e. the port for regular http websites). Thus, the gollum wiki is forwarded to `http://162.38.184.118/wiki` using apache2 mod_proxy. The httpd.conf of the apache server contains: 
 
     <VirtualHost *:80>
         ServerAdmin florian.schneider@univ-montp2.fr
@@ -46,5 +46,9 @@ The labdocs wiki is served by the gollums integrated Sinatra webserver to `local
         ProxyPassReverse /wiki http://localhost:4567/wiki
     </VirtualHost>
 
+This can be modifies calling the file in the terminal based editor nano
 
+```bash
+sudo nano /etc/apache2/httpd.conf
+```
 
