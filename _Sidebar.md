@@ -23,6 +23,8 @@
 ### Publishing
 
    * [[ Licenses | publishing/licenses ]]
+   * [[ Publication policy | publicationpolicy ]]
+
 
 ### [[Programming | programming  ]]
 
