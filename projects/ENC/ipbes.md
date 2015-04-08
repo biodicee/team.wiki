@@ -5,7 +5,7 @@ This is a list of links and resources on the Intergovernmental science-policy Pl
 - [Wikipedia](https://en.wikipedia.org/wiki/Intergovernmental_Science-Policy_Platform_on_Biodiversity_and_Ecosystem_Services)
 
 ## Scientific articles
-- Loreau and Oteng-Yeboah, 2006, Diversity without representation,  *Nature*
+- [Loreau and Oteng-Yeboah, 2006, Diversity without representation,  *Nature*](/projects/ENC/ipbes/Loreau et al_2006.pdf)
 - Diáz et al., 2015 A Rosetta Stone for Nature’s Benefits to People, *PLOS Biology*
 
 ## official documents
