@@ -3,18 +3,11 @@ The projects
 
 ## CASCADE
 
-(Flo, Alain and Sonia)
+(Flo, Alain, Alex, Guilhem, and Sonia)
 
 ## Early warning signs
 
 (Sonia)
-
-## GBIF Ebbe Nielsen Challenge
-
-> This open incentive competition seeks to encourage innovative uses of the more than half a billion species occurrence records mobilized through GBIF’s international network. These creative applications of GBIF-mediated data may come in a wide variety of forms and formats—new analytical research, richer policy-relevant visualizations, web and mobile applications, improvements to processes around data digitization, quality and access, or something else entirely
-
-* [[ Brainstorming | /projects/ENC/brainstorm ]] : ideas for our contribution
-* [[ Tools | /projects/ENC/tools]] : collection of code tools to access and analyse the species occurance data of the GBIF database
 
 ## Climate change & Community recomposition
 
