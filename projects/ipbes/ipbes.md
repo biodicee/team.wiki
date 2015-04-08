@@ -15,4 +15,7 @@ This is a list of links and resources on the Intergovernmental science-policy Pl
 
 ## sources of information
 
-The mailing lists of the national ecological societies (SFE, BES) and the International Network of Next Generation Ecologists (INNGE) forwards many information on IPBES. There is an official mailing list. 
+The mailing lists of the national ecological societies (SFE, BES) and the International Network of Next Generation Ecologists (INNGE) forwards many information on IPBES. There is an official mailing list that you can subscribe to [at the bottom of the official website](http://www.ipbes.net/) and a [Twitter account](https://twitter.com/IPBES). 
+Also the [Future Earth Network](http://futureearth.org/blog) is an official observer of the IPBES process. 
+
+The international scientific platform on Biodiversity research, DIVERSITAS, is an important network where the IPBES is going to draw experts from. 
