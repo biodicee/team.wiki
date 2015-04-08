@@ -49,7 +49,7 @@
 
    * [[Working remotely | productivity/remoteworking]]
 
-### [[The Workstation | useworkstation ]]
+### [[ Workstation | useworkstation ]]
 
 - [[ use as file storage | workstation/setupftp]]
 - [[ set-up a ssh connection | workstation/useSSH ]]
