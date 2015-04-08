@@ -10,6 +10,9 @@
    * [[IPBES | projects/ipbes/ipbes ]] 
    * [[CTI Review | /projects/CTI/review]]
    * [[Community Weighted Meanings | /projects/CTI/cwm]] 
+   * [[CASCADE grazing | /projects/CASCADE/grazing ]] 
+   * [[CASCADE resilience | /projects/CASCADE/resilience ]]
+   * [[CASCADE evolution | /projects/CASCADE/evolution ]]
 
 ### [[Writing | writing ]]
 
