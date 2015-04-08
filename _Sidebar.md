@@ -5,6 +5,10 @@
    * [[Infrastructure | overview/about_infrastructure ]]
    * [[The wiki | overview/use_labdocs ]]
 
+### Projects
+
+   * [[IPBES | projects/ipbes/ipbes ]] 
+
 ### [[Writing | writing ]]
 
    * [[Classic word processors | writing/about_word ]]
