@@ -2,7 +2,6 @@
 
    * [[The team | overview/about_team ]]
    * [[The projects | overview/about_projects ]]
-     * GBIF challenge: [[ tools | projects/ENC/tools ]], [[ brainstorming | projects/ENC/brainstorm]]
    * [[Infrastructure | overview/about_infrastructure ]]
    * [[The wiki | overview/use_labdocs ]]
 
@@ -31,7 +30,9 @@
 * [[Python | programming/python]]
 * [[R | programming/R/R-basics]]
 
-### [[Modelling | modelling  ]]
+### [[Modelling and Data | modelling  ]]
+
+* [[ GBif | projects/ENC/tools ]]
 * [[Sensitivity Analysis | modelling/Sensitivity-Analysis]]
 
 
