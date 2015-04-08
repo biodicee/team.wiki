@@ -8,6 +8,8 @@
 ### Projects
 
    * [[IPBES | projects/ipbes/ipbes ]] 
+   * [[CTI Review | /projects/CTI/review]]
+   * [[Community Weighted Meanings | /projects/CTI/cwm]] 
 
 ### [[Writing | writing ]]
 
