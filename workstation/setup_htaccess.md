@@ -11,9 +11,69 @@ Open webservers with proxy forwarding are welcome targets for attackers. Thus, w
 First, as described in the security concept, visibility of the webserver is constrained by the University firewall to the IP range 162.38.184.1 -- 162.38.184.255 as well as computers logged in via VPN only to port 80 (for http connections). To change this, ask Yannik Frontera of the ISEM IT desk.
 Second, the only port open to anyone from the internet is port 22, which is the default port for ssh connections, which we need to connect to the workstation via command line to run simulations and exchange files. This has to be secured by [[disabling ssh connections by password | ../workstation/aboutsecurity#security-concept-on-the-workstation_security-settings_ssh-via-private-public-key-only]] and by fortifying the computers firewall against [[brute force attacks | ../workstation/aboutsecurity#security-concept-on-the-workstation_security-settings_firewall]].
 
+All in all this means, any shared web content must be forwarded to port 80 using apache webserver. 
+
 ## install apache
 
-This means, any content must be forwarded to port 80 using apache webserver. 
+Apache can be installed easily using the [LAMP stack](https://help.ubuntu.com/community/ApacheMySQLPHP) (Linux-Apache-MySQL-PHP), which provides all the tools you need to run a website on your computer (see [apache docs](http://httpd.apache.org/docs/)):
+
+```bash
+$ sudo apt-get install lamp-server^ 
+```
+
+There are a couple of modules that need to be enabled using the tool `a2enmod`: 
+
+```
+$ sudo a2enmod
+```
+
+it lists all the modules that are available and asks you to list those you want enabled. Just copy this line
+
+```
+proxy proxy_ajp proxy_http rewrite deflate headers proxy_balancer proxy_connect proxy_html
+```
+
+after a restart of your apache you can start using the modules. 
+
+> Apache2 has the concept of sites, which are separate configuration files that Apache2 will read. These are available in /etc/apache2/sites-available. By default, there is one site available called 000-default. This is what you will see when you browse to http://localhost or http://127.0.0.1. You can have many different site configurations available, and activate only those that you need. 
+ ([source: Ubuntu help page](https://help.ubuntu.com/community/ApacheMySQLPHP#Checking_Apache_2_installation))
+
+This means, we need to redefine the localhost site. To do this, we disable the default site and enable a newly defined site called 'wikis.conf', which we place in the 'sites-available' directory. This new site actually is only forwarding the content that is provided by gollum on port '4567' to a virtual host at port 80. 
+
+1. create the new site: 
+    ```
+    $ nano /etc/apache2/sites-available/wikis.conf
+    ```
+    and paste 
+    ```
+<VirtualHost *:80>
+    ServerAdmin florian.schneider@univ-montp2.fr
+    ServerName 162.38.184.118
+    ProxyPreserveHost On
+
+    # setup the proxy
+    <Proxy *>
+        Order allow,deny
+        Allow from all
+    </Proxy>
+    ProxyPass /wiki http://localhost:4567/wiki
+    ProxyPassReverse /wiki http://localhost:4567/wiki
+
+    ProxyPass /welcomewiki http://localhost:5678/welcomewiki
+    ProxyPassReverse /welcomewiki http://localhost:5678/welcomewiki
+</VirtualHost>
+
+    ``` 
+    exit with `CTRL`+`X` and confirm saving. 
+2. disable default and enable wikis.conf
+   ```
+   $ sudo a2dissite 000-default && sudo a2ensite wikis
+   ```
+
+
+https://www.digitalocean.com/community/tutorials/how-to-use-apache-http-server-as-reverse-proxy-using-mod_proxy-extension
+
+https://httpd.apache.org/docs/2.2/mod/mod_proxy.html
 
 
 ## configure port forwarding
