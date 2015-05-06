@@ -9,7 +9,7 @@ More general, apache delivers the content provided by the wiki to the fixed web-
 
 Open webservers with proxy forwarding are welcome targets for attackers. Thus, we need to accept a couple of security measures.  
 First, as described in the security concept, visibility of the webserver is constrained by the University firewall to the IP range 162.38.184.1 -- 162.38.184.255 as well as computers logged in via VPN only to port 80 (for http connections). To change this, ask Yannik Frontera of the ISEM IT desk.
-Second, the only port open to anyone from the internet is port 22, which is the default port for ssh connections, which we need to connect to the workstation via command line to run simulations and exchange files. This has to be secured by [[disabling ssh connections by password | workstation/aboutsecurity#security-concept-on-the-workstation_security-settings_ssh-via-private-public-key-only]] and by fortifying the computers firewall against [[brute force attacks | workstation/aboutsecurity#security-concept-on-the-workstation_security-settings_firewall]].
+Second, the only port open to anyone from the internet is port 22, which is the default port for ssh connections, which we need to connect to the workstation via command line to run simulations and exchange files. This has to be secured by [[disabling ssh connections by password | ../workstation/aboutsecurity#security-concept-on-the-workstation_security-settings_ssh-via-private-public-key-only]] and by fortifying the computers firewall against [[brute force attacks | ../workstation/aboutsecurity#security-concept-on-the-workstation_security-settings_firewall]].
 
 ## install apache
 
