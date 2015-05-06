@@ -74,6 +74,18 @@ It is not as convenient as the cloud storage solutions, because after editing th
 #### self hosted OwnCloud
 ...
 
+## VPN connections
+
+ISEM provides a virtual private network (VPN) that members of the institute can connect to. This tunnels the connection of your mobile or home computer through the university network, which means you are surfing the internet using an official university based IP address. This is useful if you want to access journal content that is made available after a library subscription of the UM2 or CNRS, which means it is available if your IP address is associated to those institutions. 
+
+Setting up a VPN on your computer is usually easy and only requires your e-mail credentials (university mail address and password). 
+
+### Windows 8
+Hit the windows button and type `VPN` and chose the menu item to configure VPN connections. 
+
+...
+
+### Ubuntu 
 
 ## Remote connections
 
