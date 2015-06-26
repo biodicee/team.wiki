@@ -1,6 +1,6 @@
 ### [[Overview | overview]]
 
-   * [[The team | overview/about_team ]]
+   * [[The team | about_team ]]
    * [[The projects | overview/about_projects ]]
    * [[Infrastructure | overview/about_infrastructure ]]
    * [[The wiki | overview/use_labdocs ]]
