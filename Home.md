@@ -16,7 +16,7 @@ Well, just use the buttons and edit whatever you like.
 
 Good to know: 
 
-- The files are written in [[Markdown | writing/use_markdown]]
+- The files are written in [[Markdown | use_markdown]]
 - in the editor mode of any page, you can always update the sidebar and footer 
 - Since there is no user management system behind, you might want to state your authorship or contribution at the beginning of an article, just below the first header (e.g. by Sonia and Flo) or the header of the paragraph you contributed. This might be useful for further questions on the issue.
 - You can clone the entire wiki using git and run it offline 
